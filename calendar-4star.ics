@@ -19,37 +19,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261130-3c16ce904c@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261130T093000
-DTEND;TZID=Asia/Shanghai:20261130T100000
-SUMMARY:中国11月官方PMI
-DESCRIPTION:全称: 中国 11月 官方 PMI（制造业／非制造业／
- 综合）\n重要性: ★★★★☆\n状态: 已确认（统计局月
- 末最后一天 09:30 惯例）\n北京时间: 09:30（美东: —）\n
- 前值: 10月：制造业 49.3、非制造业 49.7、综合 49.7（制造
- 业 2026 年首次重回收缩）\n预期: 制造业 49.4（Reuters 调
- 查 13 位经济学家中值口径，非彭博／Refinitiv 原始值）
- ；服务业 49.6\n关联资产: A股、人民币、商品货币\n关注
- 点: 12 月中央经济工作会议前最重要的内生景气读数；
- 若制造业连续第二个月低于 50，政策加码预期将进一步
- 强化。\n来源: 国家统计局 2026 年信息发布日程（stats.gov
- .cn，月末最后一天 09:30）\n— 生成自「下周经济大事日
- 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:中国
-CATEGORIES:中国资产
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：中国11月官方PMI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20261201-e0cad8064e@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261201T230000
 DTEND;TZID=Asia/Shanghai:20261201T233000
@@ -76,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261201-dba9ce4ed1@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261201T230200
 DTEND;TZID=Asia/Shanghai:20261201T233200
@@ -103,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261203-1577b6dd76@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261203T050500
 DTEND;TZID=Asia/Shanghai:20261203T055000
@@ -132,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261203-237bd48682@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261203T230000
 DTEND;TZID=Asia/Shanghai:20261203T233000
@@ -159,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261204-a91157a3df@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261204T213000
 DTEND;TZID=Asia/Shanghai:20261204T220000
@@ -187,23 +158,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261209-cf1e4cb679@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093000
 DTEND;TZID=Asia/Shanghai:20261209T100000
 SUMMARY:中国11月CPI
 DESCRIPTION:全称: 中国 11月 CPI（居民消费价格指数）\n重
- 要性: ★★★★☆\n状态: 预计\n北京时间: 09:30（美东: 
- —）\n前值: 10 月 同比 +0.7%（涨幅回落 0.2pp，11/9 公布）
- ；9月 +0.9%、核心 +1.0%（统计局 10/14 公布）\n预期: 未获
- 取\n关联资产: A股、港股、人民币、债市\n关注点: 统计
- 局惯例于每月 9 日前后发布（本期具体日期以 2026 年发
- 布日程表为准，标「预计」）；居民端通胀能否走出低
- 位，决定市场对内需政策空间的判断。\n来源: 国家统计
- 局《2026年主要统计信息发布日程表》——12 月日程页未
- 核实，标「预计」；前值引自统计局已公布数据\n— 生
- 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
- tiv/FactSet 口径
+ 要性: ★★★★☆\n状态: 已确认（国家统计局 2026 年发
+ 布日程表：12/9 09:30）\n北京时间: 09:30（美东: —）\n前
+ 值: 10 月 同比 +0.7%（涨幅回落 0.2pp，11/9 公布）；9月 +0.
+ 9%、核心 +1.0%（统计局 10/14 公布）\n预期: 未获取\n关联
+ 资产: A股、港股、人民币、债市\n关注点: 统计局惯例于
+ 每月 9 日前后发布（本期具体日期以 2026 年发布日程表
+ 为准，标「预计」）；居民端通胀能否走出低位，决定
+ 市场对内需政策空间的判断。\n来源: 国家统计局《2026
+ 年主要统计信息发布日程表》（stats.gov.cn：居民消费价
+ 格指数月度报告 12 月 9/三 09:30）\n— 生成自「下周经济
+ 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -216,21 +187,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261209-423a49213a@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093100
 DTEND;TZID=Asia/Shanghai:20261209T100100
 SUMMARY:中国11月PPI
 DESCRIPTION:全称: 中国 11月 PPI（工业生产者出厂价格指数
- ）\n重要性: ★★★★☆\n状态: 预计\n北京时间: 09:31（
- 美东: —）\n前值: 10 月 同比 +5.7%（涨幅扩大 0.7pp、2022/7
-  以来新高，11/9 公布）；9月 +5.0%、环比 +1.2%（统计局 10
- /14 公布）\n预期: 未获取\n关联资产: A股、工业品、人民
- 币\n关注点: 与 CPI 同日 09:30 发布；「上游强、终端弱」
- 的剪刀差走向是周期股与工业品定价核心。\n来源: 国家
- 统计局《2026年主要统计信息发布日程表》——标「预计
- 」\n— 生成自「下周经济大事日历」，一致预期仅采用
- 彭博/Refinitiv/FactSet 口径
+ ）\n重要性: ★★★★☆\n状态: 已确认（国家统计局 2026
+  年发布日程表：12/9 09:30）\n北京时间: 09:31（美东: —）
+ \n前值: 10 月 同比 +5.7%（涨幅扩大 0.7pp、2022/7 以来新高
+ ，11/9 公布）；9月 +5.0%、环比 +1.2%（统计局 10/14 公布）
+ \n预期: 未获取\n关联资产: A股、工业品、人民币\n关注
+ 点: 与 CPI 同日 09:30 发布；「上游强、终端弱」的剪刀
+ 差走向是周期股与工业品定价核心。\n来源: 国家统计局
+ 《2026年主要统计信息发布日程表》（stats.gov.cn：工业生
+ 产者价格指数月度报告 12 月 9/三 09:30）\n— 生成自「下
+ 周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 
+ 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -243,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-b38f18e314@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T030000
 DTEND;TZID=Asia/Shanghai:20261210T033000
@@ -276,7 +249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-06051721b6@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T220000
@@ -306,7 +279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261212-9d058f7274@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261212T050000
 DTEND;TZID=Asia/Shanghai:20261212T054500
@@ -334,25 +307,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
 SUMMARY:中国11月经济数据
 DESCRIPTION:全称: 中国 11月 规模以上工业增加值 / 社会消
  费品零售总额 / 固定资产投资 / 城镇调查失业率\n重要
- 性: ★★★★☆\n状态: 预计（统计局惯例，待日程确认
- ）\n北京时间: 10:00（美东: —）\n前值: 10 月（11/16 公布
- ）：工业增加值 +4.8%、社零 +0.4%、1–10 月固投 -8.1%、失
- 业率 5.1%；三季度 GDP +4.5%\n预期: 未获取\n关联资产: A股
- （顺周期/消费/地产链）、港股、人民币\n关注点: 中央
- 经济工作会议（惯例 12 月中旬）前最后一份月度增长数
- 据；10 月官方 PMI 重回收缩（49.3）后，11 月读数是「内
- 需能否止跌」的关键检验，直接影响会议政策加码预期
- 。\n来源: 国家统计局《2026年主要统计信息发布日程表
- 》——12 月日程以统计局公告为准，标「预计」\n— 生
- 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
- tiv/FactSet 口径
+ 性: ★★★★☆\n状态: 已确认（国家统计局 2026 年发布
+ 日程表：12/15 10:00）\n北京时间: 10:00（美东: —）\n前值:
+  10 月（11/16 公布）：工业增加值 +4.8%、社零 +0.4%、1–10
+  月固投 -8.1%、失业率 5.1%；三季度 GDP +4.5%\n预期: 未获
+ 取\n关联资产: A股（顺周期/消费/地产链）、港股、人民
+ 币\n关注点: 中央经济工作会议（惯例 12 月中旬）前最
+ 后一份月度增长数据；10 月官方 PMI 重回收缩（49.3）后
+ ，11 月读数是「内需能否止跌」的关键检验，直接影响
+ 会议政策加码预期。\n来源: 国家统计局《2026年主要统
+ 计信息发布日程表》（stats.gov.cn：国民经济运行情况 12 
+ 月 15/二 10:00，同步发布工业生产／社零／固投／房地产
+ ／失业率）\n— 生成自「下周经济大事日历」，一致预
+ 期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -365,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5d887e8b48@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T101500
 DTEND;TZID=Asia/Shanghai:20261215T104500
@@ -396,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5e197d1f8f@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -425,7 +399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -460,7 +434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6f36944f02@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T204500
 DTEND;TZID=Asia/Shanghai:20261218T211500
@@ -495,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -524,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261129T011824Z
+DTSTAMP:20261201T012506Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -549,6 +523,67 @@ BEGIN:VALARM
 TRIGGER:-PT20M
 ACTION:DISPLAY
 DESCRIPTION:20分钟后：美国11月PCE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
+DTSTAMP:20261201T012506Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20261231T030000
+DTEND;TZID=Asia/Shanghai:20261231T033000
+SUMMARY:美联储12月FOMC纪要
+DESCRIPTION:全称: 美联储 FOMC 12月8–9日会议纪要（含点阵
+ 图与 SEP 讨论）\n重要性: ★★★★☆\n状态: 已确认（美
+ 联储"三周规则"：12/30 14:00 ET＝北京 12/31 03:00）\n北京时
+ 间: 03:00（美东: 12/30 14:00）\n前值: 12/8–9 会议决议将于
+ 本窗口 12/10 03:00（北京）公布（含点阵图 SEP）；会前 CM
+ E 定价 12 月加息 25bp 约 97.8%（11/25 核心 PCE 3.3% 三年最高
+ 后）\n预期: —\n关联资产: 美股、美债、美元、黄金\n关
+ 注点: 含点阵图与经济预测的会议纪要，揭示 12 月决议
+ 的内部分歧与 2027 年利率路径中值；美东 12/30 14:00 发布
+ ，北京时间落在元旦前夜 12/31 凌晨 03:00。\n来源: Federal 
+ Reserve 会议纪要发布日程（cmelitegroup Fed Minutes 表：12/8–
+ 9 会议纪要预计 2026-12-30 发布；gate.com 交叉确认）\n— 
+ 生成自「下周经济大事日历」，一致预期仅采用彭博/Ref
+ initiv/FactSet 口径
+LOCATION:政策/央行
+CATEGORIES:美国\,央行/政策
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美联储12月FOMC纪要
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
+DTSTAMP:20261201T012506Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20261231T093000
+DTEND;TZID=Asia/Shanghai:20261231T100000
+SUMMARY:中国12月官方PMI
+DESCRIPTION:全称: 中国 12月 官方 PMI（制造业／非制造业／
+ 综合）\n重要性: ★★★★☆\n状态: 已确认（国家统计
+ 局 2026 年发布日程表：12/31 09:30）\n北京时间: 09:30（美
+ 东: —）\n前值: 11月：制造业 49.4、非制造业 49.7、综合 
+ 50.0（11/30 公布；制造业连续第二个月低于 50）\n预期: 
+ 未获取\n关联资产: A股、人民币、商品货币\n关注点: 2026
+  年最后一个官方景气读数；制造业若连续两月低于 50，
+ 将强化中央经济工作会议后政策加码预期，与 11 月经济
+ 数据（12/15）共同定调年初增长斜率。\n来源: 国家统计
+ 局《2026年主要统计信息发布日程表》（stats.gov.cn：采购
+ 经理指数月度报告 12 月 31/四 09:30）\n— 生成自「下周
+ 经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口
+ 径
+LOCATION:中国
+CATEGORIES:中国资产
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：中国12月官方PMI
 END:VALARM
 END:VEVENT
 END:VCALENDAR
