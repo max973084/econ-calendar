@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261203-1577b6dd76@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261203T050500
 DTEND;TZID=Asia/Shanghai:20261203T055000
@@ -30,13 +30,25 @@ DESCRIPTION:全称: Salesforce（CRM）FY2027 Q3 财报\n重要性: ★
  后发布，电话会议 5:00 pm ET＝北京 12/3 06:00）\n北京时间:
   05:05（美东: 12/2 盘后）\n前值: 上季（FY27Q2，8/26）营收
  双位数增长并上调全年指引，EPS 5.90\n预期: 未获取（第
- 三方口径不引用）\n关联资产: 美股软件板块、纳指\n关
- 注点: Agentforce／Data Cloud 的 AI 货币化增速与 Slack、Content
- ful 并表节奏——企业软件 AI 支出景气的旗舰读数。\n来
- 源: Salesforce IR：investor.salesforce.com/news/news-details/2026/Sales
- force-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-We
- bcast/default.aspx\n— 生成自「下周经济大事日历」，一致
- 预期仅采用彭博/Refinitiv/FactSet 口径
+ 三方口径不引用）\n公布值: 12/3 05:05 前后（美东 12/2 盘
+ 后）：营收 116.3 亿美元（同比 +13%，预估 114.7 亿；含 In
+ formatica 贡献 4.70 亿）；订阅与支持营收 111 亿（+14%，预
+ 估 109.5 亿）；cRPO 336 亿（+14%）、RPO 653 亿（+10%）；non-G
+ AAP EPS 4.14（+27%）、GAAP EPS 2.47（+13%）；GAAP 营业利润率 2
+ 2.8%、non-GAAP 36.4%；经营现金流 16 亿（-29%）、自由现金
+ 流 15 亿（-33%）；FY27Q4 指引营收 121.4–122.9 亿（+8–10%
+ ，低于预期 123.4 亿）、FY27 全年营收指引中值上调 7\,500
+  万美元至 462.5–464.0 亿。AI 货币化提速（Data 360 单季处
+ 理 177 万亿条记录 +461%、Slackbot 200 万 MAU +75% QoQ、Agentic W
+ ork Units 累计 152 亿），但 Q4 指引不及预期致盘后跌超 12
+ %。来源：Salesforce 官方新闻稿（12/2）/SEC 8-K\n关联资产: 
+ 美股软件板块、纳指\n关注点: Agentforce／Data Cloud 的 AI 
+ 货币化增速与 Slack、Contentful 并表节奏——企业软件 AI 
+ 支出景气的旗舰读数。\n来源: Salesforce IR：investor.salesfor
+ ce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-
+ Fiscal-2027-Earnings-Release-and-Webcast/default.aspx\n— 生成自「
+ 下周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactS
+ et 口径
 LOCATION:美股
 CATEGORIES:财报\,美国
 STATUS:CONFIRMED
@@ -49,7 +61,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261203-237bd48682@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261203T230000
 DTEND;TZID=Asia/Shanghai:20261203T233000
@@ -76,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261204-a91157a3df@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261204T213000
 DTEND;TZID=Asia/Shanghai:20261204T220000
@@ -85,13 +97,15 @@ DESCRIPTION:全称: 美国 11月 非农就业报告（含失业率、平
  均时薪）\n重要性: ★★★★★\n状态: 已确认\n北京时间
  : 21:30（美东: 12/4 08:30）\n前值: 10月 +16.5 万、失业率 4.1%
  （11/6 公布；8–9 月合计上修 8.4 万；时薪同比 +3.1%；9 
- 月修正后 +6.0 万）\n预期: 未获取\n关联资产: 美元指数
- 、美债收益率、黄金、美股\n关注点: 12/8–9 FOMC（含点
- 阵图）前最后一份就业报告；静默期内定价几乎完全由
- 本报告与本周 ISM 决定——偏强数据将坐实 12 月加息 25b
- p。\n来源: BLS《Employment Situation》发布日程（bls.gov/schedul
- e，2026-12-04 08:30 ET）\n— 生成自「下周经济大事日历」
- ，一致预期仅采用彭博/Refinitiv/FactSet 口径
+ 月修正后 +6.0 万）\n预期: 9 万（Reuters 11/30 调查中值，
+ 区间 8.5–9.2 万）；失业率 4.1%（持平）；平均时薪环比
+  +0.3%（前值 +0.4%）\n关联资产: 美元指数、美债收益率、
+ 黄金、美股\n关注点: 12/8–9 FOMC（含点阵图）前最后一
+ 份就业报告；静默期内定价几乎完全由本报告与本周 ISM
+  决定——偏强数据将坐实 12 月加息 25bp。\n来源: BLS《Em
+ ployment Situation》发布日程（bls.gov/schedule，2026-12-04 08:30 E
+ T）\n— 生成自「下周经济大事日历」，一致预期仅采用
+ 彭博/Refinitiv/FactSet 口径
 LOCATION:美国
 CATEGORIES:美国
 STATUS:CONFIRMED
@@ -104,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261209-cf1e4cb679@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093000
 DTEND;TZID=Asia/Shanghai:20261209T100000
@@ -133,7 +147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261209-423a49213a@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093100
 DTEND;TZID=Asia/Shanghai:20261209T100100
@@ -162,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-b38f18e314@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T030000
 DTEND;TZID=Asia/Shanghai:20261210T033000
@@ -195,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-06051721b6@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T220000
@@ -225,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261212-9d058f7274@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261212T050000
 DTEND;TZID=Asia/Shanghai:20261212T054500
@@ -253,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
@@ -285,7 +299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5d887e8b48@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T101500
 DTEND;TZID=Asia/Shanghai:20261215T104500
@@ -316,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5e197d1f8f@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -345,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -380,7 +394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6f36944f02@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T204500
 DTEND;TZID=Asia/Shanghai:20261218T211500
@@ -415,7 +429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -444,7 +458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -473,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -504,7 +518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261202T011248Z
+DTSTAMP:20261203T010745Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
