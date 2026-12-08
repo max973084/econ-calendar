@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261209-cf1e4cb679@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093000
 DTEND;TZID=Asia/Shanghai:20261209T100000
@@ -30,13 +30,14 @@ DESCRIPTION:全称: 中国 11月 CPI（居民消费价格指数）\n重
  布日程表：12/9 09:30）\n北京时间: 09:30（美东: —）\n前
  值: 10 月 同比 +0.7%（涨幅回落 0.2pp，11/9 公布）；9月 +0.
  9%、核心 +1.0%（统计局 10/14 公布）\n预期: 未获取\n关联
- 资产: A股、港股、人民币、债市\n关注点: 统计局惯例于
- 每月 9 日前后发布（本期具体日期以 2026 年发布日程表
- 为准，标「预计」）；居民端通胀能否走出低位，决定
- 市场对内需政策空间的判断。\n来源: 国家统计局《2026
- 年主要统计信息发布日程表》（stats.gov.cn：居民消费价
- 格指数月度报告 12 月 9/三 09:30）\n— 生成自「下周经济
- 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+ 资产: A股、港股、人民币、债市\n关注点: 国家统计局 20
+ 26 年发布日程表确认 12/9 09:30 发布（已确认）；机构预
+ 期 CPI 同比约 +0.6%（未指明机构，不采信为一致预期，fo
+ recast 未获取）。居民端通胀能否走出低位，决定市场对
+ 内需政策空间的判断。\n来源: 国家统计局《2026年主要
+ 统计信息发布日程表》（stats.gov.cn：居民消费价格指数
+ 月度报告 12 月 9/三 09:30）\n— 生成自「下周经济大事日
+ 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -49,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261209-423a49213a@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261209T093100
 DTEND;TZID=Asia/Shanghai:20261209T100100
@@ -78,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-b38f18e314@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T030000
 DTEND;TZID=Asia/Shanghai:20261210T033000
@@ -88,18 +89,19 @@ DESCRIPTION:全称: 美联储 FOMC 利率决议（12月8–9日会议，
  ralreserve.gov 官方日历）\n北京时间: 03:00（美东: 12/9 14:00
  ）\n前值: 当前联邦基金利率 3.75%–4.00%（9/16 加息 25bp、
  10/28 维持不变，10–2 表决、Cook/Hammack 主张加息）；12 
- 月加息 25bp 定价约 92%（12/3 ISM 服务业 55.8＋初请 18.1 万
- 后；路透 93 位经济学家全数预计加息 25bp、50bp 基本出
- 清）\n预期: —\n关联资产: 美股、美债、美元、黄金\n关
- 注点: 本窗口收官段最大事件：① 是否加息 25bp；② 点
- 阵图与 SEP 对 2027 年利率路径的中值；③ 声明与记者会
- （14:30 ET＝北京 03:30）对通胀「更高更久」的表述。会
- 前最后输入：11/25 10 月 PCE 与 12/4 11 月非农；决议次日
- 晚间 21:30 即公布 11 月 CPI，构成 24 小时「政策＋通胀」
- 双落地。\n来源: Federal Reserve Board 官方日历（federalreserve
- .gov/monetarypolicy/fomccalendars.htm：FOMC meeting December 8–9）\n
- — 生成自「下周经济大事日历」，一致预期仅采用彭博
- /Refinitiv/FactSet 口径
+ 月加息 25bp 定价近 100%（CME，12/8）——路透 93 位经济学
+ 家全数预计加息 25bp 至 4.00%–4.25%、50bp 基本出清；11 月
+ 非农 -0.6 万令 2027 年再加息押注由三次削减至两次\n预
+ 期: —\n关联资产: 美股、美债、美元、黄金\n关注点: 本
+ 窗口收官段最大事件：① 是否加息 25bp；② 点阵图与 SE
+ P 对 2027 年利率路径的中值；③ 声明与记者会（14:30 ET
+ ＝北京 03:30）对通胀「更高更久」的表述。会前最后输
+ 入：11/25 10 月 PCE 与 12/4 11 月非农；决议次日晚间 21:30 
+ 即公布 11 月 CPI，构成 24 小时「政策＋通胀」双落地。\
+ n来源: Federal Reserve Board 官方日历（federalreserve.gov/monetary
+ policy/fomccalendars.htm：FOMC meeting December 8–9）\n— 生成自
+ 「下周经济大事日历」，一致预期仅采用彭博/Refinitiv/Fa
+ ctSet 口径
 LOCATION:政策/央行
 CATEGORIES:美国\,央行/政策
 STATUS:CONFIRMED
@@ -112,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-a02ce68d07@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T050100
 DTEND;TZID=Asia/Shanghai:20261210T054600
@@ -145,7 +147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261210-06051721b6@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T220000
@@ -154,15 +156,18 @@ DESCRIPTION:全称: 美国 11月 CPI（含核心 CPI）\n重要性: ★
  ★★★★\n状态: 已确认（BLS 官方日程）\n北京时间: 21:3
  0（美东: 12/10 08:30）\n前值: 10 月 CPI 环比 +0.4%、核心环
  比 +0.3%（11/10 公布，连续三个月 0.3%）；⚠️ 2025 年停
- 摆缺基数，BLS 不发布官方同比，仅环比可比（9 月环比 
- +0.6%，汽油贡献过半）\n预期: 未获取\n关联资产: 美股、
- 美债、美元、黄金\n关注点: 决议落地约 18 小时后接续
- 发布的月度通胀读数：若决议加息而 CPI 环比继续偏强
- ，将进一步坐实「更高更久」；能源分项（9 月汽油环
- 比 +9.1%）仍是最大扰动。\n来源: U.S. BLS《Schedule of Selecte
- d Releases 2026》（Consumer Price Index for November 2026，12/10 08:30
-  ET）\n— 生成自「下周经济大事日历」，一致预期仅采
- 用彭博/Refinitiv/FactSet 口径
+ 摆致 10 月同比缺基数，本期（11 月）恢复同比口径——
+ 市场预期 CPI 同比约 3.7%–3.8%、核心同比约 2.9%，整体环
+ 比因油价回落或转负（未取得彭博／Refinitiv／FactSet 原
+ 始一致预期，forecast 未获取）\n预期: 未获取\n关联资产:
+  美股、美债、美元、黄金\n关注点: 决议落地约 18 小时
+ 后接续发布的月度通胀读数（12/10 08:30 ET＝北京 21:30）
+ ：本期恢复同比口径，市场关注同比是否升至约 3.8% 及
+ 核心环比是否守住 +0.2%；若核心环比再触及 0.3%，将强
+ 化「更高更久」与 2027 前置加息预期。\n来源: U.S. BLS《S
+ chedule of Selected Releases 2026》（Consumer Price Index for November 
+ 2026，12/10 08:30 ET）\n— 生成自「下周经济大事日历」，
+ 一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:美国
 CATEGORIES:美国
 STATUS:CONFIRMED
@@ -175,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
@@ -207,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5d887e8b48@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T101500
 DTEND;TZID=Asia/Shanghai:20261215T104500
@@ -238,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5e197d1f8f@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -267,7 +272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -302,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6f36944f02@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T204500
 DTEND;TZID=Asia/Shanghai:20261218T211500
@@ -337,7 +342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -366,7 +371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -395,7 +400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -426,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -456,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -483,7 +488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -510,7 +515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -536,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -563,7 +568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -589,7 +594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261207T011939Z
+DTSTAMP:20261208T012555Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
