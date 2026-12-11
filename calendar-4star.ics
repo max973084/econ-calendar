@@ -19,134 +19,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261210-b38f18e314@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261210T030000
-DTEND;TZID=Asia/Shanghai:20261210T033000
-SUMMARY:美联储FOMC决议
-DESCRIPTION:全称: 美联储 FOMC 利率决议（12月8–9日会议，
- 含点阵图 SEP）\n重要性: ★★★★★\n状态: 已确认（fede
- ralreserve.gov 官方日历）\n北京时间: 03:00（美东: 12/9 14:00
- ）\n前值: 当前联邦基金利率 3.75%–4.00%（9/16 加息 25bp、
- 10/28 维持不变，10–2 表决、Cook/Hammack 主张加息）；12 
- 月加息 25bp 定价近 100%（CME，12/8）——路透 93 位经济学
- 家全数预计加息 25bp 至 4.00%–4.25%、50bp 基本出清；11 月
- 非农 -0.6 万令 2027 年再加息押注由三次削减至两次\n预
- 期: —\n公布值: 12/9（美东）FOMC 以 12–0 全票加息 25bp 
- 至 4.00%–4.25%，为三个月内第二次加息、符合预期。点
- 阵图：2027 年底中值 4.6%（9 月 4.1%，暗示再加 50bp）、202
- 8 年 4.1%、2029 年 3.6%、长期 3.4%；SEP 上调 2026 GDP 至 2.9%
- （前 2.3%）、2027 至 2.5%，2027 失业率 4.2%、核心 PCE 2.7%。
- 沃什记者会：通胀过高但「不认为在恶化」、金融条件
- 已收紧，并称将弱化点阵图承诺机制——市场解读紧缩
- 接近尾段：10Y 美债跌逾 7bp 失守 5% 收 4.952%、美元指数
- 收 104.58（-0.12%）、现货黄金收涨 1.98% 至 3\,832.98（三周
- 新高）（新华社/央视/新华财经 12/10）。\n关联资产: 美
- 股、美债、美元、黄金\n关注点: 已公布（12/10 03:00）：F
- OMC 全票 12–0 加息 25bp 至 4.00%–4.25%（三个月内第二次
- 、符合预期）。点阵图 2027 年底中值升至 4.6%（9 月 4.1%
- ，暗示再加 50bp）、2028 年 4.1%、长期 3.4%；SEP 上调 2026 G
- DP 至 2.9%（前 2.3%）。沃什称通胀过高但「不认为在恶化
- 」、弱化点阵图承诺机制——市场解读紧缩近尾段：10Y 
- 美债失守 5% 收 4.952%、黄金 +1.98% 至 3\,832.98、美元收 104.
- 58。今晚 21:30 美国 11 月 CPI 为下一道检验。\n来源: Federa
- l Reserve Board 官方日历（federalreserve.gov/monetarypolicy/fomccale
- ndars.htm：FOMC meeting December 8–9）\n— 生成自「下周经济
- 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:政策/央行
-CATEGORIES:美国\,央行/政策
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：美联储FOMC决议
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:econ-20261210-a02ce68d07@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261210T050100
-DTEND;TZID=Asia/Shanghai:20261210T054600
-SUMMARY:博通FY26Q4财报
-DESCRIPTION:全称: 博通 Broadcom（AVGO）FY2026 Q4 财报\n重要性:
-  ★★★★☆\n状态: 已确认（博通 IR 11/9 公告：12/9 美股
- 盘后发布，电话会 PT 14:00＝ET 17:00＝北京 12/10 06:00）\n北
- 京时间: 05:01（美东: 12/9 盘后（电话会 17:00 ET＝北京 12/1
- 0 06:00））\n前值: FY2026 Q3（8 月公布）：营收 296 亿（+86%
- ）、AI 半导体 167 亿；公司对 Q4 指引约 348 亿、其中 AI 
- 半导体 217 亿（管理层目标，非一致预期）\n预期: 未获
- 取\n公布值: FY26Q4（截至 11/1）营收 354.4 亿美元（+97%，
- 预期 348.8 亿）、调整后 EPS 3.91（预期 3.81）双超预期；A
- I 半导体收入 223 亿（+245%，超公司原指引 217 亿、占总
- 营收 63%）；半导体解决方案 265.34 亿（+140%）、基础设
- 施软件 89.08 亿（+28%）。全年营收 1\,065.31 亿（+67%）首
- 破千亿、GAAP 净利 454.66 亿（+97%）。FY27Q1 指引营收约 387
-  亿（+100%，预期 372 亿）、AI 半导体 260 亿、营业利润率
- 约 66%；上调季度股息 11% 至 0.72 美元＋授权 200 亿美元
- 回购。盘后涨约 4%（博通 8-K/财联社/21 财经 12/10）。\n
- 关联资产: 纳斯达克、美股半导体/AI 算力链、A股算力链
- \n关注点: 已公布（12/10 05:01，12/9 盘后）：FY26Q4 营收 354
- .4 亿（+97%）、调整后 EPS 3.91 双超预期；AI 半导体 223 亿
- （+245%，超原指引 217 亿）；全年营收 1\,065.31 亿首破千
- 亿。FY27Q1 指引营收约 387 亿（+100%）、AI 半导体 260 亿，
- 上调股息＋200 亿回购，盘后涨约 4%——AI ASIC 叙事再获
- 强验证，利好 A 股算力链。\n来源: Broadcom 投资者关系公
- 告（11/9：12/9 盘后发布 FY26Q4，电话会 PT 14:00）；格隆汇
- ／财联社 11/9 转述\n— 生成自「下周经济大事日历」，
- 一致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:美股
-CATEGORIES:美国\,财报
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：博通FY26Q4财报
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:econ-20261210-06051721b6@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261210T213000
-DTEND;TZID=Asia/Shanghai:20261210T220000
-SUMMARY:美国11月CPI
-DESCRIPTION:全称: 美国 11月 CPI（含核心 CPI）\n重要性: ★
- ★★★★\n状态: 已确认（BLS 官方日程）\n北京时间: 21:3
- 0（美东: 12/10 08:30）\n前值: 10 月 CPI 环比 +0.4%、核心环
- 比 +0.3%（11/10 公布，连续三个月 0.3%）；⚠️ 2025 年停
- 摆致 10 月同比缺基数，本期（11 月）恢复同比口径——
- 本期恢复同比口径后，彭博一致预期整体同比约 +3.7%、
- 核心约 +2.9%，整体环比因油价回落或转负\n预期: 整体同
- 比 +3.7%、环比 0.0%（彭博一致预期，TD Economics 12/4 汇总
- 快照）；核心同比约 +2.9%／环比 +0.2%（华尔街普遍预期
- ，彭博／Refinitiv 原始口径未取得，仅供参考）\n关联资
- 产: 美股、美债、美元、黄金\n关注点: 今晚 21:30 公布（
- 12/10 08:30 ET，截至 09:05 未发布）：决议落地约 18 小时后
- 接续的月度通胀读数，本期恢复同比口径。彭博一致预
- 期（TD Economics 12/4 汇总）整体同比 +3.7%／环比 0.0%，核
- 心同比约 +2.9%（华尔街普遍预期，原始口径未取得）。
- 若核心环比再触及 +0.3%，将强化「更高更久」与 2027 前
- 置加息预期（CME 1 月加息概率约 71%）。\n来源: U.S. BLS《
- Schedule of Selected Releases 2026》（Consumer Price Index for November
-  2026，12/10 08:30 ET）\n— 生成自「下周经济大事日历」，
- 一致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:美国
-CATEGORIES:美国
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：美国11月CPI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
@@ -178,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5d887e8b48@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T101500
 DTEND;TZID=Asia/Shanghai:20261215T104500
@@ -209,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-5e197d1f8f@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -237,8 +111,43 @@ DESCRIPTION:20分钟后：美国11月零售销售
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:econ-20261217-c1bb3219fc@weekly-econ-calendar
+DTSTAMP:20261211T012418Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20261217T204500
+DTEND;TZID=Asia/Shanghai:20261217T211500
+SUMMARY:欧洲央行利率决议
+DESCRIPTION:全称: 欧元区 欧洲央行（ECB）12月 利率决议（1
+ 2/16–17 会议，含季度宏观预测）\n重要性: ★★★★☆\n
+ 状态: 已确认（ECB 官方日历：12/16–17 会议，决议 12/17 1
+ 3:45 CET）\n北京时间: 20:45（美东: 12/17 13:45 CET（决议））
+ \n前值: 10/29 会议维持三大利率不变（存款便利利率 2.50%
+ ）；10 月 HICP 同比 4.0%（三年高位，能源 +20.8%、核心 2.5
+ %）；市场调查预计 12 月加息 25bp 至存款利率 2.75%\n预期
+ : 未获取\n关联资产: 欧元、欧洲股市（STOXX 600）、美元
+ 指数（间接）、全球风险偏好\n关注点: 12 月为季度预测
+ 会议（对位美联储 SEP）：决议（13:45 CET＝北京 20:45）与
+ 更新后的 2027–2028 年通胀／增长预测同时公布，拉加德
+ 记者会 14:30 CET＝北京 21:30。焦点：存款利率是否上调 25
+ bp 至 2.75%，以及新预测对能源冲击「暂时性 vs 持续性」
+ 的定性。通过欧元与美欧利差对美元指数、人民币形成
+ 间接传导。\n来源: ECB《Schedules for the meetings of the Governin
+ g Council and General Council》官方日历（16/12/2026 Day 1、17/12/2
+ 026 Day 2 followed by press conference）\n— 生成自「下周经济
+ 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:全球（间接关联）
+CATEGORIES:全球\,央行/政策
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：欧洲央行利率决议
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -272,43 +181,8 @@ DESCRIPTION:20分钟后：日本央行利率决议
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:econ-20261218-6f36944f02@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261218T204500
-DTEND;TZID=Asia/Shanghai:20261218T211500
-SUMMARY:欧洲央行利率决议
-DESCRIPTION:全称: 欧元区 欧洲央行（ECB）12月 利率决议（1
- 2/16–17 会议，含季度宏观预测）\n重要性: ★★★★☆\n
- 状态: 已确认（ECB 官方日历：12/16–17 会议，决议 12/17 1
- 3:45 CET）\n北京时间: 20:45（美东: 12/17 13:45 CET（决议））
- \n前值: 10/29 会议维持三大利率不变（存款便利利率 2.50%
- ）；10 月 HICP 同比 4.0%（三年高位，能源 +20.8%、核心 2.5
- %）；市场调查预计 12 月加息 25bp 至存款利率 2.75%\n预期
- : 未获取\n关联资产: 欧元、欧洲股市（STOXX 600）、美元
- 指数（间接）、全球风险偏好\n关注点: 12 月为季度预测
- 会议（对位美联储 SEP）：决议（13:45 CET＝北京 20:45）与
- 更新后的 2027–2028 年通胀／增长预测同时公布，拉加德
- 记者会 14:30 CET＝北京 21:30。焦点：存款利率是否上调 25
- bp 至 2.75%，以及新预测对能源冲击「暂时性 vs 持续性」
- 的定性。通过欧元与美欧利差对美元指数、人民币形成
- 间接传导。\n来源: ECB《Schedules for the meetings of the Governin
- g Council and General Council》官方日历（16/12/2026 Day 1、17/12/2
- 026 Day 2 followed by press conference）\n— 生成自「下周经济
- 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:全球（间接关联）
-CATEGORIES:全球\,央行/政策
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：欧洲央行利率决议
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -337,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -366,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -397,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -427,7 +301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -454,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -481,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -507,7 +381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -534,7 +408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -560,7 +434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261210T011123Z
+DTSTAMP:20261211T012418Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
