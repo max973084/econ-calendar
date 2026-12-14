@@ -19,32 +19,33 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261215-5401aad915@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+UID:econ-20261215-f943ffa32c@weekly-econ-calendar
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261215T051500
-DTEND;TZID=Asia/Shanghai:20261215T060000
+DTSTART;TZID=Asia/Shanghai:20261215T050000
+DTEND;TZID=Asia/Shanghai:20261215T054500
 SUMMARY:甲骨文FY27Q2财报
 DESCRIPTION:全称: 甲骨文 Oracle（ORCL）FY2027 Q2 财报\n重要性
- : ★★★★☆\n状态: 已确认（Oracle IR 12/7 公告：12/14 盘
- 后发布，电话会 CT 16:00＝北京 12/15 06:00）\n北京时间: 05:
- 15（美东: 12/14 16:15）\n前值: FY2027 Q1：营收 193.45 亿（+29.
- 6%）、OCI 云基建 73.9 亿（+121%）、剩余履约义务 RPO 6\,640
-  亿；单季资本开支 284.99 亿致自由现金流 -53.96 亿、当
- 季完成 200 亿美元增发\n预期: 未获取（市场预期营收约 
- 212 亿美元、EPS 约 1.90，第三方汇总口径，非一致预期）
- \n关联资产: ORCL、纳斯达克100、AI基建链、美债\n关注点:
-  AI 基建龙头，12/14 盘后（北京 12/15 05:15）发布 FY27Q2（
- 截至 11/30），电话会 12/15 06:00。焦点：OCI 云增速、资本
- 开支与融资计划、自由现金流能否改善、数据中心建置
- 进度。上季 RPO 6\,640 亿相当于 FY27 营收指引下限的 7.38 
- 倍，但积压订单不等于当期收入；公司 5 年期 CDS 利差 1
- 2 月初升至约 385bp 创历史新高，本场财报已成检验 AI 融
- 资可持续性的关键试金石，对纳指与 AI 链外溢影响大。
- \n来源: Oracle 投资者关系 12/7 公告（investor.oracle.com）；
- 财联社／群益期货周报 12/11；Odaily／financefeeds 12/11\n— 
- 生成自「下周经济大事日历」，一致预期仅采用彭博/Ref
- initiv/FactSet 口径
+ : ★★★★☆\n状态: 已确认（Oracle IR 12/7：12/14 盘后；
+ 新闻稿具体分钟未明确，按盘后起始时间列示）\n北京
+ 时间: 05:00（美东: 12/14 盘后（电话会 17:00 ET＝北京 12/15 
+ 06:00））\n前值: FY2027 Q1：营收 193.45 亿（+29.6%）、OCI 云
+ 基建 73.9 亿（+121%）、剩余履约义务 RPO 6\,640 亿；单季
+ 资本开支 284.99 亿致自由现金流 -53.96 亿、当季完成 200 
+ 亿美元增发\n预期: 未获取（市场预期营收约 212 亿美元
+ 、EPS 约 1.90，第三方汇总口径，非一致预期）\n关联资
+ 产: ORCL、纳斯达克100、AI基建链、美债\n关注点: AI 基建
+ 龙头，12/14 盘后（北京 12/15 05:00 后）发布 FY27Q2（截至 1
+ 1/30），电话会北京 06:00。焦点：OCI 云增速、资本开支
+ 与融资计划、自由现金流能否改善、数据中心建置进度
+ 。上季 RPO 6\,640 亿相当于 FY27 营收指引下限的 7.38 倍，
+ 但积压订单不等于当期收入；本场财报是检验 AI 融资可
+ 持续性的关键试金石，对纳指与 AI 链外溢影响大。\n来
+ 源: Oracle IR 2026/12/7 公告（https://investor.oracle.com/investor-ne
+ ws/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Y
+ ear-2027-Earnings-Announcement/default.aspx：12/14 盘后，电话会 16
+ :00 CT＝17:00 ET＝北京 06:00）\n— 生成自「下周经济大事
+ 日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:美股
 CATEGORIES:美国\,财报\,ai
 STATUS:CONFIRMED
@@ -57,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
@@ -69,14 +70,15 @@ DESCRIPTION:全称: 中国 11月 规模以上工业增加值 / 社会消
   10 月（11/16 公布）：工业增加值 +4.8%、社零 +0.4%、1–10
   月固投 -8.1%、失业率 5.1%；三季度 GDP +4.5%\n预期: 未获
  取\n关联资产: A股（顺周期/消费/地产链）、港股、人民
- 币\n关注点: 中央经济工作会议（惯例 12 月中旬）前最
- 后一份月度增长数据；10 月官方 PMI 重回收缩（49.3）后
- ，11 月读数是「内需能否止跌」的关键检验，直接影响
- 会议政策加码预期。\n来源: 国家统计局《2026年主要统
- 计信息发布日程表》（stats.gov.cn：国民经济运行情况 12 
- 月 15/二 10:00，同步发布工业生产／社零／固投／房地产
- ／失业率）\n— 生成自「下周经济大事日历」，一致预
- 期仅采用彭博/Refinitiv/FactSet 口径
+ 币\n关注点: 中央经济工作会议定调后首份月度增长数据
+ ，国新办同日 10:00 召开发布会。重点验证工业增加值能
+ 否延续、社零是否明显回升、1–11 月固投降幅是否收窄
+ ；结果将决定「积极有为宏观政策」在需求端的兑现节
+ 奏。\n来源: 国家统计局《2026年主要统计信息发布日程
+ 表》（stats.gov.cn：国民经济运行情况 12 月 15/二 10:00，
+ 同步发布工业生产／社零／固投／房地产／失业率）\n
+ — 生成自「下周经济大事日历」，一致预期仅采用彭博
+ /Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -88,39 +90,8 @@ DESCRIPTION:20分钟后：中国11月经济数据
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:econ-20261215-5d887e8b48@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261215T101500
-DTEND;TZID=Asia/Shanghai:20261215T104500
-SUMMARY:中国12月MLF
-DESCRIPTION:全称: 中国 12月 中期借贷便利（MLF）操作规模
- 与中标利率\n重要性: ★★★★☆\n状态: 待确认（操作
- 日以央行公告为准）\n北京时间: 10:15（美东: —）\n前值
- : 11 月 MLF 已落地（11/25）：8\,000 亿元 1 年期（到期 1 万
- 亿、缩量续作净回笼 2\,000 亿）＋同日 7 天逆回购 5\,000 
- 亿；10 月为 10/26：7\,000 亿、中标利率 2.00%；1 年期 MLF 
- 利率自 2025 年 5 月起未动\n预期: 未获取\n关联资产: A股
- （银行/券商）、港股、人民币、中国国债\n关注点: 12 
- 月 MLF 续作规模与利率是 12/21 LPR 报价的定价基础；年末
- 跨年流动性安排（7 天逆回购加量与否）同期观察。\n来
- 源: 来源：未获取，待核实（人民银行公开市场业务交
- 易公告；若延续近月节奏则 12/25 前后操作（10 月为 10/26
- ））\n— 生成自「下周经济大事日历」，一致预期仅采
- 用彭博/Refinitiv/FactSet 口径
-LOCATION:政策/央行
-CATEGORIES:中国资产\,央行/政策
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：中国12月MLF
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20261215-0a9a71961e@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -139,10 +110,11 @@ DESCRIPTION:全称: 美国 11月 PPI（含核心 PPI）\n重要性: ★
  社／晨星汇总，一致预期口径未取得、仅供参考）。若
  核心 PPI 环比仍在 +0.3% 以上将夯实再加息定价、美债收
  益率上行；若明显走软则是年末风险资产喘息窗口。\n
- 来源: U.S. Bureau of Labor Statistics 官方发布日程（12/15 08:30 
- ET，11 月数据）；财联社 12/13 前瞻；Morningstar 12 月日历\
- n— 生成自「下周经济大事日历」，一致预期仅采用彭
- 博/Refinitiv/FactSet 口径
+ 来源: U.S. Bureau of Labor Statistics PPI 官方发布日程（https://
+ www.bls.gov/schedule/news_release/ppi.htm：11 月数据 12/15 08:30 ET
+ ）；财联社 12/13 前瞻；Morningstar 12 月日历\n— 生成自「
+ 下周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactS
+ et 口径
 LOCATION:美国
 CATEGORIES:美国
 STATUS:CONFIRMED
@@ -155,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261216-2e62981475@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261216T213000
 DTEND;TZID=Asia/Shanghai:20261216T220000
@@ -186,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261217-c1bb3219fc@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261217T204500
 DTEND;TZID=Asia/Shanghai:20261217T211500
@@ -220,27 +192,29 @@ DESCRIPTION:20分钟后：欧洲央行利率决议
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:econ-20261218-c9738b4c11@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+UID:econ-20261218-dfcb819560@weekly-econ-calendar
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261218T051500
-DTEND;TZID=Asia/Shanghai:20261218T060000
+DTSTART;TZID=Asia/Shanghai:20261218T050000
+DTEND;TZID=Asia/Shanghai:20261218T054500
 SUMMARY:美光FY27Q1财报
 DESCRIPTION:全称: 美光 Micron（MU）FY2027 Q1 财报\n重要性: ★
- ★★★☆\n状态: 已确认（多源一致：12/17 盘后发布，美
- 光 IR 日程）\n北京时间: 05:15（美东: 12/17 16:15）\n前值: 
- 未获取（上季指引与一致预期口径未取得）\n预期: 未获
- 取\n关联资产: MU、费城半导体指数、AI存储链、纳斯达
- 克100\n关注点: 存储／HBM 龙头，12/17 盘后（北京 12/18 05:1
- 5）发布 FY27Q1。焦点：HBM 高带宽内存供货与定价、DRAM／
- NAND 价格能否守高位、毛利率与资本开支指引——AI 服
- 务器内存需求的核心验证；市场高度关注内存价格能否
- 延续高价（群益期货 12/11）。本场紧接三大央行决议、
- 又逢美股四巫日（12/18），财报与仓位再平衡叠加或放
- 大日内波动。\n来源: Morningstar 12 月财报日历（12/17 Micron
- ）；群益期货周报 12/11；财联社《环球下周看点》12/13\n
- — 生成自「下周经济大事日历」，一致预期仅采用彭博
- /Refinitiv/FactSet 口径
+ ★★★☆\n状态: 已确认（美光 IR：12/17 盘后；新闻稿具
+ 体分钟未明确，按盘后起始时间列示）\n北京时间: 05:00
+ （美东: 12/17 盘后（电话会 16:30 ET＝北京 12/18 05:30））\n
+ 前值: 未获取（上季指引与一致预期口径未取得）\n预期
+ : 未获取\n关联资产: MU、费城半导体指数、AI存储链、纳
+ 斯达克100\n关注点: 存储／HBM 龙头，12/17 盘后（北京 12/1
+ 8 05:00 后）发布 FY27Q1，电话会北京 05:30。焦点：HBM 高带
+ 宽内存供货与定价、DRAM／NAND 价格能否守高位、毛利率
+ 与资本开支指引——AI 服务器内存需求的核心验证。本
+ 场紧接三大央行决议、又逢美股四巫日（12/18），财报
+ 与仓位再平衡叠加或放大日内波动。\n来源: Micron IR 2026/
+ 11/19 公告（https://investors.micron.com/news/press-release/2026/Micro
+ n-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026
+ ：电话会 14:30 MT＝16:30 ET＝北京 05:30）\n— 生成自「下
+ 周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 
+ 口径
 LOCATION:美股
 CATEGORIES:美国\,财报\,ai
 STATUS:CONFIRMED
@@ -253,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -281,7 +255,7 @@ DESCRIPTION:全称: 日本央行（BOJ）12月 货币政策会议决议
  仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:全球（间接关联）
 CATEGORIES:全球\,央行/政策
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -291,7 +265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -320,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -348,8 +322,41 @@ DESCRIPTION:20分钟后：美国11月PCE
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
+DTSTAMP:20261214T012800Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:中国12月MLF
+DESCRIPTION:全称: 中国 12月 中期借贷便利（MLF）操作规模
+ 与中标利率\n重要性: ★★★★☆\n状态: 待确认（央行
+ 未预排操作日）\n北京时间: 待定（美东: —）\n前值: 11 
+ 月 MLF 已落地（11/25）：8\,000 亿元 1 年期（到期 1 万亿
+ 、缩量续作净回笼 2\,000 亿）＋同日 7 天逆回购 5\,000 亿
+ ；10 月为 10/26：7\,000 亿、中标利率 2.00%；1 年期 MLF 利
+ 率自 2025 年 5 月起未动\n预期: 未获取\n关联资产: A股（
+ 银行/券商）、港股、人民币、中国国债\n关注点: 按近
+ 月操作节奏，12 月 MLF 更可能落在 12/25 前后而非 12/15；
+ 原条目日期与来源自相矛盾，本轮移至 12/25 并标「待定
+ 」。续作规模与利率是 12/21 LPR 后流动性观察点，具体
+ 以央行公告为准。\n来源: 来源：未获取，待核实（人民
+ 银行公开市场业务交易公告；10 月操作日 10/26、11 月操
+ 作日 11/25，12 月官方操作日未预排）\n— 生成自「下周
+ 经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口
+ 径
+LOCATION:政策/央行
+CATEGORIES:中国资产\,央行/政策
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20261225T010000Z
+ACTION:DISPLAY
+DESCRIPTION:今日：中国12月MLF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -380,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -410,7 +417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -427,7 +434,7 @@ DESCRIPTION:全称: 美国 12月 ISM 制造业 PMI\n重要性: ★★★
  ctSet 口径
 LOCATION:美国
 CATEGORIES:美国
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -437,7 +444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -464,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -480,7 +487,7 @@ DESCRIPTION:全称: 美国 12月 ISM 非制造业（服务业）PMI\n重
  致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:美国
 CATEGORIES:美国
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -490,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -517,7 +524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -533,7 +540,7 @@ DESCRIPTION:全称: 中国 12月 CPI（居民消费价格指数）\n重
  期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -543,7 +550,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261213T012202Z
+DTSTAMP:20261214T012800Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
@@ -559,7 +566,7 @@ DESCRIPTION:全称: 中国 12月 PPI（工业生产者出厂价格指数
  预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
