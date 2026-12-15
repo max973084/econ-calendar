@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261215-f943ffa32c@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T050000
 DTEND;TZID=Asia/Shanghai:20261215T054500
@@ -33,19 +33,32 @@ DESCRIPTION:全称: 甲骨文 Oracle（ORCL）FY2027 Q2 财报\n重要性
  基建 73.9 亿（+121%）、剩余履约义务 RPO 6\,640 亿；单季
  资本开支 284.99 亿致自由现金流 -53.96 亿、当季完成 200 
  亿美元增发\n预期: 未获取（市场预期营收约 212 亿美元
- 、EPS 约 1.90，第三方汇总口径，非一致预期）\n关联资
- 产: ORCL、纳斯达克100、AI基建链、美债\n关注点: AI 基建
- 龙头，12/14 盘后（北京 12/15 05:00 后）发布 FY27Q2（截至 1
- 1/30），电话会北京 06:00。焦点：OCI 云增速、资本开支
- 与融资计划、自由现金流能否改善、数据中心建置进度
- 。上季 RPO 6\,640 亿相当于 FY27 营收指引下限的 7.38 倍，
- 但积压订单不等于当期收入；本场财报是检验 AI 融资可
- 持续性的关键试金石，对纳指与 AI 链外溢影响大。\n来
- 源: Oracle IR 2026/12/7 公告（https://investor.oracle.com/investor-ne
- ws/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Y
- ear-2027-Earnings-Announcement/default.aspx：12/14 盘后，电话会 16
- :00 CT＝17:00 ET＝北京 06:00）\n— 生成自「下周经济大事
- 日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+ 、EPS 约 1.90，第三方汇总口径，非一致预期）\n公布值: 
+ 营收 220.89 亿美元 +38%（LSEG 预期 213.2 亿）、调整后 EPS 2
+ .04（预期 1.89）、GAAP EPS 1.58；云收入 143.28 亿 +80%，其中
+  OCI 云基建 100.37 亿首破单季百亿 +146%、SaaS 42.91 亿 +10%
+ ；RPO 6\,380 亿（同比 +1\,150 亿、较上季 6\,640 亿回落约 26
+ 0 亿）；当季资本开支约 308 亿、自由现金流 -244 亿（上
+ 季 -54 亿）；完成约 200 亿美元股债发行（含向软银出售
+  Ampere 股份获 27 亿美元收益）；Q3 指引营收 +36–40%／云
+ 收入 +75–81%／调整后 EPS 2.03–2.11 均高于预期；宣布 203
+ 0 财年前不再新增融资。盘后一度 +6–7% 后收窄至约 +1
+ –3%，常规时段收 98.625 美元（+1.49%、年内约 -49%）\n关
+ 联资产: ORCL、纳斯达克100、AI基建链、美债\n关注点: 【
+ 已公布】AI 基建融资试金石落地：营收 220.89 亿美元 +38%
+ 、调整后 EPS 2.04 双超 LSEG 预期（213.2 亿／1.89）；云收
+ 入 143.28 亿 +80%，OCI 云基建 100.37 亿首破百亿 +146%、SaaS 4
+ 2.91 亿 +10%；但自由现金流 -244 亿（上季 -54 亿）、资本
+ 开支约 308 亿，RPO 6\,380 亿较上季 6\,640 亿回落约 260 亿
+ ——「利润超预期、现金大失血」撕裂市场，盘后一度 
+ +6–7% 后收窄至约 +1–3%，年内仍跌约 49%。宣布 2030 财
+ 年前不再新增融资，Q3 营收／云收入／EPS 指引均高于预
+ 期，缓解 AI 融资可持续担忧，对纳指与 AI 链外溢影响
+ 大。\n来源: Oracle 2026/12/14 提交的 SEC 8-K 新闻稿（sec.gov/A
+ rchives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm）；第一
+ 财经／财联社 12/15；Oracle IR 12/7 公告（电话会 16:00 CT＝1
+ 7:00 ET＝北京 06:00）\n— 生成自「下周经济大事日历」，
+ 一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:美股
 CATEGORIES:美国\,财报\,ai
 STATUS:CONFIRMED
@@ -58,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-48b1231a58@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T103000
@@ -69,16 +82,26 @@ DESCRIPTION:全称: 中国 11月 规模以上工业增加值 / 社会消
  日程表：12/15 10:00）\n北京时间: 10:00（美东: —）\n前值:
   10 月（11/16 公布）：工业增加值 +4.8%、社零 +0.4%、1–10
   月固投 -8.1%、失业率 5.1%；三季度 GDP +4.5%\n预期: 未获
- 取\n关联资产: A股（顺周期/消费/地产链）、港股、人民
- 币\n关注点: 中央经济工作会议定调后首份月度增长数据
- ，国新办同日 10:00 召开发布会。重点验证工业增加值能
- 否延续、社零是否明显回升、1–11 月固投降幅是否收窄
- ；结果将决定「积极有为宏观政策」在需求端的兑现节
- 奏。\n来源: 国家统计局《2026年主要统计信息发布日程
- 表》（stats.gov.cn：国民经济运行情况 12 月 15/二 10:00，
- 同步发布工业生产／社零／固投／房地产／失业率）\n
- — 生成自「下周经济大事日历」，一致预期仅采用彭博
- /Refinitiv/FactSet 口径
+ 取\n公布值: 工业增加值同比 +4.6%（预期中值 5.0%／前值 
+ +4.8%，券商调研口径非一致预期）、环比 +0.31%；社零 44\
+ ,096 亿元同比 +0.5%（预期中值 1.0%／前值 +0.4%）；1–11 
+ 月固投 395\,107 亿元同比 -8.9%（预期中值 -8.2%／前值 -8.1%
+ ）；城镇调查失业率 5.1%（持平）；装备制造业 +10.2%、
+ 高技术制造业 +18.3%、房地产开发投资 -22.1%（国家统计
+ 局 12/15）\n关联资产: A股（顺周期/消费/地产链）、港股
+ 、人民币\n关注点: 【已公布】中央经济工作会议后首份
+ 月度增长答卷：11 月规上工业增加值同比 +4.6%（低于机
+ 构预期中值 5.0%）、环比 +0.31%，装备制造 +10.2%／高技术
+ 制造 +18.3% 为主要支撑；社零 44\,096 亿元同比 +0.5%（低
+ 于预期中值 1.0%）、通讯器材 +3.7%／汽车 -20.5%；1–11 月
+ 固投 395\,107 亿元同比 -8.9%（降幅扩大 0.8pp）、房地产开
+ 发投资 -22.1%；城镇调查失业率 5.1% 持平。生产强、需求
+ 弱格局延续，稳增长政策仍待在需求端兑现。\n来源: 国
+ 家统计局 2026/12/15《11 月份经济运行总体平稳 向新向优
+ 态势明显》及附表（stats.gov.cn/sj/zxfbhjd/202612/t20261215_19660
+ 84.html）；新华社／人民网 12/15 转述\n— 生成自「下周
+ 经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口
+ 径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
@@ -91,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261215-0a9a71961e@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
@@ -127,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261216-2e62981475@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261216T213000
 DTEND;TZID=Asia/Shanghai:20261216T220000
@@ -158,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261217-c1bb3219fc@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261217T204500
 DTEND;TZID=Asia/Shanghai:20261217T211500
@@ -193,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-dfcb819560@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T050000
 DTEND;TZID=Asia/Shanghai:20261218T054500
@@ -227,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
@@ -265,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -294,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -323,7 +346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -356,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -387,7 +410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -417,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -444,7 +467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -471,7 +494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -497,7 +520,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -524,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -550,7 +573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261214T012800Z
+DTSTAMP:20261215T021751Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
