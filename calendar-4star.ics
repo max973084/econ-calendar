@@ -19,61 +19,30 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261216-2e62981475@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+UID:econ-20261217-d7c7b6d960@weekly-econ-calendar
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261216T213000
-DTEND;TZID=Asia/Shanghai:20261216T220000
-SUMMARY:美国11月零售销售
-DESCRIPTION:全称: 美国 11月 零售销售（Advance Monthly Retail Sa
- les）\n重要性: ★★★★☆\n状态: 已确认（U.S. Census Burea
- u 官方经济指标日程：12/16 08:30 ET）\n北京时间: 21:30（美
- 东: 12/16 08:30）\n前值: 10 月零售销售 11/17 公布：环比 +0.
- 2%、同比 +6.8%（四年最快）、控制组 +0.6%；9 月环比 +0.8%
- （修正值）\n预期: 未获取\n关联资产: 美股（消费/零售
- ）、美债、美元\n关注点: 假日购物季开局的核心月度读
- 数，是判断消费韧性、校准 2027 年政策路径的关键；与
- 感恩节—圣诞季零售数据形成交叉验证。本期经官方日
- 程核实为 12/16（周三）08:30 ET＝北京 21:30，已从原误置
- 的 12/15 更正。\n来源: U.S. Census Bureau 官方发布日程（cens
- us.gov/retail/release_schedule.html：12/16 08:30 ET，11 月数据）\n
- — 生成自「下周经济大事日历」，一致预期仅采用彭博
- /Refinitiv/FactSet 口径
-LOCATION:美国
-CATEGORIES:美国
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：美国11月零售销售
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:econ-20261217-c1bb3219fc@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261217T204500
-DTEND;TZID=Asia/Shanghai:20261217T211500
+DTSTART;TZID=Asia/Shanghai:20261217T201500
+DTEND;TZID=Asia/Shanghai:20261217T204500
 SUMMARY:欧洲央行利率决议
 DESCRIPTION:全称: 欧元区 欧洲央行（ECB）12月 利率决议（1
  2/16–17 会议，含季度宏观预测）\n重要性: ★★★★☆\n
- 状态: 已确认（ECB 官方日历：12/16–17 会议，决议 12/17 1
- 3:45 CET）\n北京时间: 20:45（美东: 12/17 13:45 CET（决议））
- \n前值: 10/29 会议维持三大利率不变（存款便利利率 2.50%
- ）；10 月 HICP 同比 4.0%（三年高位，能源 +20.8%、核心 2.5
- %）；市场调查预计 12 月加息 25bp 至存款利率 2.75%\n预期
- : 未获取\n关联资产: 欧元、欧洲股市（STOXX 600）、美元
- 指数（间接）、全球风险偏好\n关注点: 12 月为季度预测
- 会议（对位美联储 SEP）：决议（13:45 CET＝北京 20:45）与
- 更新后的 2027–2028 年通胀／增长预测同时公布，拉加德
- 记者会 14:30 CET＝北京 21:30。焦点：存款利率是否上调 25
- bp 至 2.75%，以及新预测对能源冲击「暂时性 vs 持续性」
- 的定性。通过欧元与美欧利差对美元指数、人民币形成
- 间接传导。\n来源: ECB《Schedules for the meetings of the Governin
- g Council and General Council》官方日历（16/12/2026 Day 1、17/12/2
- 026 Day 2 followed by press conference）\n— 生成自「下周经济
- 大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+ 状态: 已确认（ECB 官方日历：12/16–17 会议；决议 13:15 U
+ TC／记者会 13:45 UTC）\n北京时间: 20:15（美东: 12/17 13:15 CE
+ T（决议））\n前值: 10/29 会议维持三大利率不变（存款
+ 便利利率 2.50%）；10 月 HICP 同比 4.0%（三年高位，能源 +
+ 20.8%、核心 2.5%）；市场调查预计 12 月加息 25bp 至存款
+ 利率 2.75%\n预期: 未获取\n关联资产: 欧元、欧洲股市（ST
+ OXX 600）、美元指数（间接）、全球风险偏好\n关注点: 12
+  月为季度预测会议（对位美联储 SEP）：决议 13:15 UTC＝
+ 北京 20:15，拉加德记者会 13:45 UTC＝北京 20:45。焦点：存
+ 款利率是否上调 25bp 至 2.75%，以及新预测对能源冲击「
+ 暂时性 vs 持续性」的定性。通过欧元与美欧利差对美元
+ 指数、人民币形成间接传导。\n来源: ECB 官方会议日历
+ （https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html：1
+ 2/16–17 会议）；ECB 决议发布惯例 13:15 UTC、记者会 13:45 
+ UTC\n— 生成自「下周经济大事日历」，一致预期仅采用
+ 彭博/Refinitiv/FactSet 口径
 LOCATION:全球（间接关联）
 CATEGORIES:全球\,央行/政策
 STATUS:CONFIRMED
@@ -86,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-dfcb819560@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T050000
 DTEND;TZID=Asia/Shanghai:20261218T054500
@@ -123,35 +92,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261218T103000
 DTEND;TZID=Asia/Shanghai:20261218T110000
 SUMMARY:日本央行利率决议
 DESCRIPTION:全称: 日本央行（BOJ）12月 货币政策会议决议
  （12/17–18 会议，含展望报告）\n重要性: ★★★★☆\n
- 状态: 预计（会议日程惯例，决议时点以 BOJ 公告为准）
- \n北京时间: 10:30（美东: 12/18 午前 JST（预计））\n前值: 
- 10/30 会议维持 1.25% 不变（首次承认基础通胀与 2% 目标
- 相符）；三季度 GDP 折年率 -0.1%（时隔四个季度负增长
- ，但设备投资 +1.6% 与内需韧性支撑加息依据）；11/20 日
- 本 10 月核心 CPI 2.2% 后，市场对 12/18 加息概率升至约 86%
- \n预期: 未获取\n关联资产: 日元、日经225、全球风险偏
- 好、A股（间接）\n关注点: 市场普遍预期加息 25bp 至 1.5%
- ——Q3 GDP 负增长未动摇共识（弱势集中于贸易与天气，
- 内需贡献 +0.6pp）；最新（陆家嘴财经早餐 12/12）：知情
- 人士称 BOJ 评估当前金融环境仍处宽松区间、支持下周
- 将利率从 1.25% 上调至 1.5%，部分官员认为最终或升至 2%
- 。若按兵不动将触发日元急贬与套息交易重定价。决议
- 通常于会议末日中午前后（JST）公布＝北京约 10:30，以 
- BOJ 官方公告为准。\n来源: 陆家嘴财经早餐 12/12（BOJ 加
- 息评估）；钜亨网／Yahoo 财经 12/1（市场加息概率约 87%
- ）；新华财经 11/16；会议日程以日本银行官网为准，标
- 「预计」\n— 生成自「下周经济大事日历」，一致预期
- 仅采用彭博/Refinitiv/FactSet 口径
+ 状态: 已确认（BOJ 官方：12/17–18 会议；决议分钟以公
+ 告为准）\n北京时间: 10:30（美东: 12/18 午前 JST（预计）
+ ）\n前值: 10/30 会议维持 1.25% 不变（首次承认基础通胀
+ 与 2% 目标相符）；三季度 GDP 折年率 -0.1%（时隔四个季
+ 度负增长，但设备投资 +1.6% 与内需韧性支撑加息依据）
+ ；11/20 日本 10 月核心 CPI 2.2% 后，市场对 12/18 加息概率
+ 升至约 86%\n预期: 未获取\n关联资产: 日元、日经225、全
+ 球风险偏好、A股（间接）\n关注点: 市场普遍预期加息 2
+ 5bp 至 1.5%——Q3 GDP 负增长未动摇共识（弱势集中于贸易
+ 与天气，内需贡献 +0.6pp）；最新（陆家嘴财经早餐 12/12
+ ）：知情人士称 BOJ 评估当前金融环境仍处宽松区间、
+ 支持下周将利率从 1.25% 上调至 1.5%，部分官员认为最终
+ 或升至 2%。若按兵不动将触发日元急贬与套息交易重定
+ 价。决议通常于会议末日中午前后（JST）公布＝北京约 
+ 10:30，以 BOJ 官方公告为准。\n来源: 日本银行官方货币
+ 政策会议日程（https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+ ：2026/12/17–18）；决议时点为历次惯例估计，以 BOJ 当
+ 日公告为准\n— 生成自「下周经济大事日历」，一致预
+ 期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:全球（间接关联）
 CATEGORIES:全球\,央行/政策
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -161,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -190,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -219,7 +188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -252,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -283,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -313,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -340,7 +309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -367,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -393,7 +362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -420,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -446,7 +415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261216T031913Z
+DTSTAMP:20261217T050627Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
