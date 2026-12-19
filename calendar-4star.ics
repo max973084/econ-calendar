@@ -19,99 +19,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261218-dfcb819560@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261218T050000
-DTEND;TZID=Asia/Shanghai:20261218T054500
-SUMMARY:美光FY27Q1财报
-DESCRIPTION:全称: 美光 Micron（MU）FY2027 Q1 财报\n重要性: ★
- ★★★☆\n状态: 已确认（美光 IR：12/17 盘后；新闻稿具
- 体分钟未明确，按盘后起始时间列示）\n北京时间: 05:00
- （美东: 12/17 盘后（电话会 16:30 ET＝北京 12/18 05:30））\n
- 前值: FY26Q4 营收 542.3 亿美元（高于指引中值 42.3 亿）；
- 公司对本季给出 615 亿 ±15 亿营收指引（同比约 4.5 倍）
- \n预期: 营收 615 亿美元 ±15 亿（公司上季自报指引，非
- 一致预期口径）\n公布值: FY27Q1（截至 12/3）：营收 636.13
-  亿美元（上季 542.29 亿、去年同期 136.43 亿，同比 +366%
- ），GAAP 净利 472.11 亿／摊薄 EPS 41.19，非 GAAP 净利 459.0 
- 亿／EPS 39.93，调整后毛利率约 87%，经营现金流 482.48 亿
- 、调整后 FCF 365.15 亿——营收／EPS／毛利率三项创历史
- 新高并超指引上限。云内存 209.09 亿、核心数据中心 208.
- 92 亿（+778%、毛利率 90%）、移动与客户端 134.85 亿、汽
- 车与嵌入式 83.23 亿；HBM 2027 年产能已售罄。Q2 指引营收
-  680 亿 ±15 亿、非 GAAP EPS 43.50、毛利率约 87%，均高于华
- 尔街预期；新增 360 亿回购授权、季度股息 0.15 美元。
- 但 CEO 警告出口管制许可、数据中心监管与融资、消费
- 疲软对 2027–28 年行业 TAM 的综合影响达个位数百分比，
- 股价收涨 7.24% 后盘后跌逾 5%。\n关联资产: MU、费城半导
- 体指数、AI存储链、纳斯达克100\n关注点: 【已公布·创
- 纪录但盘后转跌】FY27Q1 营收 636.13 亿（+366%）、非 GAAP EP
- S 39.93、毛利率 87% 三项创历史新高并超指引上限；核心
- 数据中心 +778%、HBM 2027 产能售罄，Q2 指引 680 亿超预期
- 、新增 360 亿回购。但 CEO 警示出口管制／监管／消费疲
- 软将拖累 2027–28 行业需求，股价收涨 7.24% 后盘后跌逾 
- 5%——AI 存储高景气与需求见顶担忧的拉锯。\n来源: Micr
- on IR 2026/11/19 公告（https://investors.micron.com/news/press-release
- /2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-Decembe
- r-17-2026：电话会 14:30 MT＝16:30 ET＝北京 05:30）\n— 生成
- 自「下周经济大事日历」，一致预期仅采用彭博/Refinitiv
- /FactSet 口径
-LOCATION:美股
-CATEGORIES:美国\,财报\,ai
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：美光FY27Q1财报
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:econ-20261218-6ff4a1d276@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261218T103000
-DTEND;TZID=Asia/Shanghai:20261218T110000
-SUMMARY:日本央行利率决议
-DESCRIPTION:全称: 日本央行（BOJ）12月 货币政策会议决议
- （12/17–18 会议，含展望报告）\n重要性: ★★★★☆\n
- 状态: 已确认（BOJ 官方：12/17–18 会议；决议分钟以公
- 告为准）\n北京时间: 10:30（美东: 12/18 午前 JST（预计）
- ）\n前值: 10/30 会议维持 1.25% 不变（首次承认基础通胀
- 与 2% 目标相符）；三季度 GDP 折年率 -0.1%（时隔四个季
- 度负增长，但设备投资 +1.6% 与内需韧性支撑加息依据）
- ；11/20 日本 10 月核心 CPI 2.2% 后，市场对 12/18 加息概率
- 升至约 86%\n预期: 未获取\n关联资产: 日元、日经225、全
- 球风险偏好、A股（间接）\n关注点: 市场普遍预期加息 2
- 5bp 至 1.5%——路透 12/17 调查 70 位经济学家 100% 共识、
- 货币市场定价加息概率 97%，若落地为年内第三次加息、
- 利率创 1995 年以来最高（上次一年内三次加息为 1989 年
- ）；经济学家将 2027 年底政策利率中值预期由 1.75% 上调
- 至 2.00%。Q3 GDP 折年率 -0.1% 未动摇共识（弱势集中于贸
- 易与天气，内需贡献 +0.6pp）；12/18 07:30 日本 11 月核心 C
- PI +2.6%（一年新高）为决议提供最后数据支撑；12/12 消
- 息称 BOJ 评估金融环境宽松、支持加息，部分官员看 2%
- 。决议于北京 10:30 公布，若按兵不动将触发日元急贬与
- 套息交易重定价。【本次运行 09:18，结果尚未公布，待
- 下轮回填】\n来源: 日本银行官方货币政策会议日程（htt
- ps://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm：2026/12/17–18）；
- 决议时点为历次惯例估计，以 BOJ 当日公告为准\n— 生
- 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
- tiv/FactSet 口径
-LOCATION:全球（间接关联）
-CATEGORIES:全球\,央行/政策
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：日本央行利率决议
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -140,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -169,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -202,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -233,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -263,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -290,7 +199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -317,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -343,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -370,7 +279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -396,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261218T012248Z
+DTSTAMP:20261219T011355Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
