@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -78,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -142,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -199,7 +199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -226,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -252,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -279,7 +279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -305,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261220T052248Z
+DTSTAMP:20261221T011750Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
@@ -327,6 +327,149 @@ BEGIN:VALARM
 TRIGGER:-PT20M
 ACTION:DISPLAY
 DESCRIPTION:20分钟后：中国12月PPI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270113-8a6d298f85@weekly-econ-calendar
+DTSTAMP:20261221T011750Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270113T213000
+DTEND;TZID=Asia/Shanghai:20270113T220000
+SUMMARY:美国12月CPI
+DESCRIPTION:全称: 美国 12月 CPI（含核心 CPI）\n重要性: ★
+ ★★★★\n状态: 已确认（BLS 官方日程：2027/1/13 08:30 ET
+ ）\n北京时间: 21:30（美东: 1/13 08:30）\n前值: 11 月整体同
+ 比 +3.7%／环比 -0.1%、核心同比 +2.9%／环比 +0.2%（四项全
+ 中预期）\n预期: 未获取\n关联资产: 美股、美债、美元
+ 、黄金\n关注点: 2027 年首份通胀读数，检验「更高更久
+ 」定价能否松动；11 月四项全中预期却触发美股大跌，
+ 显示市场对核心环比高度敏感，本次为核心定价节点。\
+ n来源: 美国劳工统计局（BLS）CPI 发布日程 https://www.bls.g
+ ov/schedule/news_release/cpi.htm\n— 生成自「下周经济大事日
+ 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国\,inflation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国12月CPI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270114-1e9ed29214@weekly-econ-calendar
+DTSTAMP:20261221T011750Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270114T200000
+DTEND;TZID=Asia/Shanghai:20270114T204500
+SUMMARY:摩根大通Q4财报
+DESCRIPTION:全称: 摩根大通 JPMorgan Chase（JPM）Q4 2026 财报\n
+ 重要性: ★★★★☆\n状态: 已确认（公司 IR：2027/1/14 盘
+ 前发布、电话会 08:30 ET＝北京 21:30）\n北京时间: 20:00（
+ 美东: 1/14 07:00）\n前值: Q3 2026 营收 501.7 亿（+1.5%）、EPS 
+ 5.75（预期 5.93，不及预期）\n预期: 未获取\n关联资产: JP
+ M、标普500金融、美股银行股、美债收益率\n关注点: 【
+ 银行财报季揭幕】市场预期六大行 Q4 调整后净利双位数
+ 增长；JPM 上季 EPS 意外不及预期，本次关注净利息收入
+ 、投行与交易收入、信贷拨备及 2027 指引。电话会北京 
+ 21:30。\n来源: JPMorgan Chase IR 公告（2026/12/9 确认 1/14 08:30 
+ ET 电话会；https://www.jpmorganchase.com/ir）\n— 生成自「下
+ 周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 
+ 口径
+LOCATION:美股
+CATEGORIES:美国\,财报\,finance
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：摩根大通Q4财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270114-690706b96f@weekly-econ-calendar
+DTSTAMP:20261221T011750Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270114T213000
+DTEND;TZID=Asia/Shanghai:20270114T220000
+SUMMARY:美国12月PPI
+DESCRIPTION:全称: 美国 12月 PPI（含核心 PPI）\n重要性: ★
+ ★★★☆\n状态: 已确认（BLS 官方日程：2027/1/14 08:30 ET
+ ）\n北京时间: 21:30（美东: 1/14 08:30）\n前值: 11 月同比 +5
+ .7%／环比 -0.1%（五个月来首降）、核心环比 +0.4%（两倍
+ 于预期）、电子元器件同比 +47.8%\n预期: 未获取\n关联资
+ 产: 美债、美元、美股、工业金属\n关注点: CPI 后一日公
+ 布，重点看上游 AI 链涨价是否向核心传导；11 月「整体
+ 降温、核心黏、上游热」格局能否延续。\n来源: 美国劳
+ 工统计局（BLS）PPI 发布日程 https://www.bls.gov/schedule/news_r
+ elease/ppi.htm\n— 生成自「下周经济大事日历」，一致预
+ 期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国\,inflation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国12月PPI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270115-2bed224090@weekly-econ-calendar
+DTSTAMP:20261221T011750Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270115T213000
+DTEND;TZID=Asia/Shanghai:20270115T220000
+SUMMARY:美国12月零售销售
+DESCRIPTION:全称: 美国 12月 零售销售（Advance Monthly Retail Sa
+ les）\n重要性: ★★★★☆\n状态: 已确认（Census 官方日
+ 程：2027/1/15 08:30 ET）\n北京时间: 21:30（美东: 1/15 08:30）\
+ n前值: 11 月环比 0.0%（符合预期）、控制组 +0.7% 强于预
+ 期\n预期: 未获取\n关联资产: 美股、美债、美元、消费
+ 股\n关注点: 假日季后首份消费读数，检验控制组韧性；
+ 11 月总额持平但控制组 +0.7%，消费与制造背离能否延续
+ 。\n来源: U.S. Census Bureau https://www.census.gov/retail/（2027/1/1
+ 5 08:30 ET confirmed）\n— 生成自「下周经济大事日历」，
+ 一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国\,consumer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国12月零售销售
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270118-454e559895@weekly-econ-calendar
+DTSTAMP:20261221T011750Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270118T100000
+DTEND;TZID=Asia/Shanghai:20270118T103000
+SUMMARY:中国2026全年GDP
+DESCRIPTION:全称: 中国 2026 全年 GDP＋12月经济数据\n重要性
+ : ★★★★☆\n状态: 预计（NBS 惯例 1 月中下旬 10:00；202
+ 7 年官方日程表尚未发布， financecalendar 列 1/18 Expected）\
+ n北京时间: 10:00（美东: —）\n前值: 2026 Q3 GDP 同比 +4.5%
+ ；2025 全年 GDP 同比 +5.0%（2026/1/19 公布）\n预期: 未获取\
+ n关联资产: A股、港股、人民币、工业金属\n关注点: 2026 
+ 全年收官数据＋12 月工业增加值／社零／固投／房地产
+ ，检验「全年 4.5%–5.0% 目标」达成与需求端修复；与达
+ 沃斯年会、MLK 美股休市同日，亚洲时段定价权重高。\n
+ 来源: 国家统计局（NBS）发布日程（2026 表：https://www.sta
+ ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html；2027 表待发布
+ ）\n— 生成自「下周经济大事日历」，一致预期仅采用
+ 彭博/Refinitiv/FactSet 口径
+LOCATION:中国
+CATEGORIES:中国资产\,macro
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：中国2026全年GDP
 END:VALARM
 END:VEVENT
 END:VCALENDAR
