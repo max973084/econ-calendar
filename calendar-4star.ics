@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261223-5d3c1f8b9d@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261223-a18f34442e@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261223T213100
 DTEND;TZID=Asia/Shanghai:20261223T220100
@@ -78,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261225-d2c5679c0e@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -110,26 +110,28 @@ DESCRIPTION:今日：中国12月MLF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:econ-20261231-f49e1b98e0@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+UID:econ-20261231-9c94391258@weekly-econ-calendar
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
 SUMMARY:美联储12月FOMC纪要
-DESCRIPTION:全称: 美联储 FOMC 12月8–9日会议纪要（含点阵
- 图与 SEP 讨论）\n重要性: ★★★★☆\n状态: 已确认（美
- 联储"三周规则"：12/30 14:00 ET＝北京 12/31 03:00）\n北京时
- 间: 03:00（美东: 12/30 14:00）\n前值: 12/8–9 会议决议将于
- 本窗口 12/10 03:00（北京）公布（含点阵图 SEP）；会前 CM
- E 定价 12 月加息 25bp 约 97.8%（11/25 核心 PCE 3.3% 三年最高
- 后）\n预期: —\n关联资产: 美股、美债、美元、黄金\n关
- 注点: 含点阵图与经济预测的会议纪要，揭示 12 月决议
- 的内部分歧与 2027 年利率路径中值；美东 12/30 14:00 发布
- ，北京时间落在元旦前夜 12/31 凌晨 03:00。\n来源: Federal 
- Reserve 会议纪要发布日程（cmelitegroup Fed Minutes 表：12/8–
- 9 会议纪要预计 2026-12-30 发布；gate.com 交叉确认）\n— 
- 生成自「下周经济大事日历」，一致预期仅采用彭博/Ref
- initiv/FactSet 口径
+DESCRIPTION:全称: 美联储 FOMC 12月8–9日会议纪要\n重要性: 
+ ★★★★☆\n状态: 已确认（美联储官方 2026 年 12 月日
+ 历：12/30 14:00 ET＝北京 12/31 03:00）\n北京时间: 03:00（美
+ 东: 12/30 14:00）\n前值: 12/8–9 会议已加息 25bp 至 4.00%–4.
+ 25%（12–0），点阵图 2027 年底中值 4.6%；决议、点阵图
+ 与 SEP 已于 12/10 03:00（北京）公布并移出本窗口\n预期: 
+ —\n关联资产: 美股、美债、美元、黄金\n关注点: 纪要
+ 记录官员讨论、政策理由与投票细节，不重新发布点阵
+ 图或 SEP；焦点是 12 月全票加息后的内部鹰鸽分歧、通
+ 胀判断及 1 月路径线索。美东 12/30 14:00 发布，北京时间
+ 落在元旦前夜 12/31 凌晨 03:00。\n来源: Federal Reserve 官方 
+ 2026 年 12 月日历（FOMC Minutes\, Meeting of December 8-9，12/30 14
+ :00）：https://www.federalreserve.gov/newsevents/2026-december.htm ；
+ 三周发布规则：https://www.federalreserve.gov/monetarypolicy/fomcca
+ lendars.htm\n— 生成自「下周经济大事日历」，一致预期
+ 仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:政策/央行
 CATEGORIES:美国\,央行/政策
 STATUS:CONFIRMED
@@ -142,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -172,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270104-a6174a9efc@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270104T230000
 DTEND;TZID=Asia/Shanghai:20270104T233000
@@ -199,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -226,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270106-0de2e7319a@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270106T230000
 DTEND;TZID=Asia/Shanghai:20270106T233000
@@ -252,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -279,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -287,12 +289,13 @@ SUMMARY:中国12月CPI
 DESCRIPTION:全称: 中国 12月 CPI（居民消费价格指数）\n重
  要性: ★★★★☆\n状态: 预计（统计局惯例每月 9 日 09:
  30；2027 年日程表未发布，待核）\n北京时间: 09:30（美东
- : —）\n前值: 11月：待公布（12/9 发布）；10月：同比 +0.
- 7%\n预期: 未获取\n关联资产: A股、人民币、国债\n关注点
- : 年末通胀收官读数，观察大宗回落向终端传导与核心 C
- PI 粘性。\n来源: 来源：未获取，待核实（国家统计局惯
- 例 1/9 09:30）\n— 生成自「下周经济大事日历」，一致预
- 期仅采用彭博/Refinitiv/FactSet 口径
+ : —）\n前值: 11月：同比 +0.6%、环比 -0.2%、核心同比 +0.8
+ %（12/9 公布）；10月同比 +0.7%\n预期: 未获取\n关联资产: 
+ A股、人民币、国债\n关注点: 年末通胀收官读数，观察
+ 大宗回落向终端传导与核心 CPI 粘性。\n来源: 来源：未
+ 获取，待核实（国家统计局惯例 1/9 09:30）\n— 生成自「
+ 下周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactS
+ et 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:TENTATIVE
@@ -305,7 +308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
@@ -313,12 +316,12 @@ SUMMARY:中国12月PPI
 DESCRIPTION:全称: 中国 12月 PPI（工业生产者出厂价格指数
  ）\n重要性: ★★★★☆\n状态: 预计（统计局惯例每月 9
   日 09:30；2027 年日程表未发布，待核）\n北京时间: 09:31
- （美东: —）\n前值: 11月：待公布（12/9 发布）；10月：
- 同比 +5.7%\n预期: 未获取\n关联资产: A股、商品货币、国
- 债\n关注点: 上游价格涨幅变化，关乎工业企业利润与再
- 通胀交易。\n来源: 来源：未获取，待核实（国家统计局
- 惯例 1/9 09:30）\n— 生成自「下周经济大事日历」，一致
- 预期仅采用彭博/Refinitiv/FactSet 口径
+ （美东: —）\n前值: 11月：同比 +5.3%、环比 -0.3%（12/9 公
+ 布）；10月同比 +5.7%\n预期: 未获取\n关联资产: A股、商
+ 品货币、国债\n关注点: 上游价格涨幅变化，关乎工业企
+ 业利润与再通胀交易。\n来源: 来源：未获取，待核实（
+ 国家统计局惯例 1/9 09:30）\n— 生成自「下周经济大事日
+ 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:TENTATIVE
@@ -331,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270113-8a6d298f85@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270113T213000
 DTEND;TZID=Asia/Shanghai:20270113T220000
@@ -359,24 +362,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270114-1e9ed29214@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T200000
 DTEND;TZID=Asia/Shanghai:20270114T204500
 SUMMARY:摩根大通Q4财报
 DESCRIPTION:全称: 摩根大通 JPMorgan Chase（JPM）Q4 2026 财报\n
- 重要性: ★★★★☆\n状态: 已确认（公司 IR：2027/1/14 盘
- 前发布、电话会 08:30 ET＝北京 21:30）\n北京时间: 20:00（
- 美东: 1/14 07:00）\n前值: Q3 2026 营收 501.7 亿（+1.5%）、EPS 
- 5.75（预期 5.93，不及预期）\n预期: 未获取\n关联资产: JP
- M、标普500金融、美股银行股、美债收益率\n关注点: 【
- 银行财报季揭幕】市场预期六大行 Q4 调整后净利双位数
- 增长；JPM 上季 EPS 意外不及预期，本次关注净利息收入
- 、投行与交易收入、信贷拨备及 2027 指引。电话会北京 
- 21:30。\n来源: JPMorgan Chase IR 公告（2026/12/9 确认 1/14 08:30 
- ET 电话会；https://www.jpmorganchase.com/ir）\n— 生成自「下
- 周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 
- 口径
+ 重要性: ★★★★☆\n状态: 已确认（公司 IR：2027/1/14 约
+  07:00 ET 发布、电话会 08:30 ET＝北京 21:30）\n北京时间: 20
+ :00（美东: 1/14 07:00）\n前值: Q3 2026 营收 501.7 亿（+1.5%）
+ 、EPS 5.75（预期 5.93，不及预期）\n预期: 未获取\n关联资
+ 产: JPM、标普500金融、美股银行股、美债收益率\n关注点
+ : 【银行财报季揭幕】市场预期六大行 Q4 调整后净利双
+ 位数增长；JPM 上季 EPS 意外不及预期，本次关注净利息
+ 收入、投行与交易收入、信贷拨备及 2027 指引。电话会
+ 北京 21:30。\n来源: JPMorganChase 官方公告（2026/12/18：1/14 
+ 约 07:00 ET 发布、08:30 ET 电话会）：https://www.jpmorganchase.c
+ om/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-c
+ all\n— 生成自「下周经济大事日历」，一致预期仅采用
+ 彭博/Refinitiv/FactSet 口径
 LOCATION:美股
 CATEGORIES:美国\,财报\,finance
 STATUS:CONFIRMED
@@ -389,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270114-690706b96f@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T213000
 DTEND;TZID=Asia/Shanghai:20270114T220000
@@ -417,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270115-2bed224090@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270115T213000
 DTEND;TZID=Asia/Shanghai:20270115T220000
@@ -444,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270118-454e559895@weekly-econ-calendar
-DTSTAMP:20261221T011750Z
+DTSTAMP:20261222T070901Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270118T100000
 DTEND;TZID=Asia/Shanghai:20270118T103000
