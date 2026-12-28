@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:econ-20261231-9c94391258@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
@@ -83,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-c53d913e02@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230100
 DTEND;TZID=Asia/Shanghai:20270105T233100
@@ -140,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270107-bd67dcd883@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270107T230000
 DTEND;TZID=Asia/Shanghai:20270107T233000
@@ -168,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -195,24 +195,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
 SUMMARY:中国12月CPI
 DESCRIPTION:全称: 中国 12月 CPI（居民消费价格指数）\n重
- 要性: ★★★★☆\n状态: 预计（统计局惯例每月 9 日 09:
- 30；2027 年日程表未发布，待核）\n北京时间: 09:30（美东
- : —）\n前值: 11月：同比 +0.6%、环比 -0.2%、核心同比 +0.8
- %（12/9 公布）；10月同比 +0.7%\n预期: 未获取\n关联资产: 
- A股、人民币、国债\n关注点: 年末通胀收官读数，观察
- 大宗回落向终端传导与核心 CPI 粘性。\n来源: 来源：未
- 获取，待核实（国家统计局惯例 1/9 09:30）\n— 生成自「
- 下周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactS
- et 口径
+ 要性: ★★★★☆\n状态: 已确认（国家统计局《2027年主
+ 要统计信息发布日程表》：1/9 09:30）\n北京时间: 09:30（
+ 美东: —）\n前值: 11月：同比 +0.6%、环比 -0.2%、核心同
+ 比 +0.8%（12/9 公布）；10月同比 +0.7%\n预期: 未获取\n关联
+ 资产: A股、人民币、国债\n关注点: 年末通胀收官读数，
+ 观察大宗回落向终端传导与核心 CPI 粘性。\n来源: 国家
+ 统计局《2027年国家统计局主要统计信息发布日程表》（
+ 2026/12/28 发布，居民消费价格指数 1 月 9/六 09:30）：https
+ ://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n— 生
+ 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
+ tiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -222,23 +224,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
 SUMMARY:中国12月PPI
 DESCRIPTION:全称: 中国 12月 PPI（工业生产者出厂价格指数
- ）\n重要性: ★★★★☆\n状态: 预计（统计局惯例每月 9
-  日 09:30；2027 年日程表未发布，待核）\n北京时间: 09:31
- （美东: —）\n前值: 11月：同比 +5.3%、环比 -0.3%（12/9 公
- 布）；10月同比 +5.7%\n预期: 未获取\n关联资产: A股、商
- 品货币、国债\n关注点: 上游价格涨幅变化，关乎工业企
- 业利润与再通胀交易。\n来源: 来源：未获取，待核实（
- 国家统计局惯例 1/9 09:30）\n— 生成自「下周经济大事日
- 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+ ）\n重要性: ★★★★☆\n状态: 已确认（国家统计局《20
+ 27年主要统计信息发布日程表》：1/9 09:30）\n北京时间: 0
+ 9:31（美东: —）\n前值: 11月：同比 +5.3%、环比 -0.3%（12/9
+  公布）；10月同比 +5.7%\n预期: 未获取\n关联资产: A股、
+ 商品货币、国债\n关注点: 上游价格涨幅变化，关乎工业
+ 企业利润与再通胀交易。\n来源: 国家统计局《2027年国
+ 家统计局主要统计信息发布日程表》（2026/12/28 发布，
+ 工业生产者价格指数 1 月 9/六 09:30）：https://www.stats.gov.
+ cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n— 生成自「下周经
+ 济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -248,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270113-8a6d298f85@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270113T213000
 DTEND;TZID=Asia/Shanghai:20270113T220000
@@ -276,7 +280,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270114-1e9ed29214@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T200000
 DTEND;TZID=Asia/Shanghai:20270114T204500
@@ -307,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270114-690706b96f@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T213000
 DTEND;TZID=Asia/Shanghai:20270114T220000
@@ -335,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270115-2bed224090@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270115T213000
 DTEND;TZID=Asia/Shanghai:20270115T220000
@@ -362,32 +366,322 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270118-454e559895@weekly-econ-calendar
-DTSTAMP:20261227T011042Z
+DTSTAMP:20261228T121107Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270118T100000
 DTEND;TZID=Asia/Shanghai:20270118T103000
 SUMMARY:中国2026全年GDP
 DESCRIPTION:全称: 中国 2026 全年 GDP＋12月经济数据\n重要性
- : ★★★★☆\n状态: 预计（NBS 惯例 1 月中下旬 10:00；202
- 7 年官方日程表尚未发布， financecalendar 列 1/18 Expected）\
- n北京时间: 10:00（美东: —）\n前值: 2026 Q3 GDP 同比 +4.5%
- ；2025 全年 GDP 同比 +5.0%（2026/1/19 公布）\n预期: 未获取\
- n关联资产: A股、港股、人民币、工业金属\n关注点: 2026 
- 全年收官数据＋12 月工业增加值／社零／固投／房地产
- ，检验「全年 4.5%–5.0% 目标」达成与需求端修复；与达
- 沃斯年会、MLK 美股休市同日，亚洲时段定价权重高。\n
- 来源: 国家统计局（NBS）发布日程（2026 表：https://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html；2027 表待发布
- ）\n— 生成自「下周经济大事日历」，一致预期仅采用
- 彭博/Refinitiv/FactSet 口径
+ : ★★★★☆\n状态: 已确认（国家统计局《2027年主要统
+ 计信息发布日程表》：1/18 10:00）\n北京时间: 10:00（美东
+ : —）\n前值: 2026 Q3 GDP 同比 +4.5%；2025 全年 GDP 同比 +5.0%
+ （2026/1/19 公布）\n预期: 未获取\n关联资产: A股、港股、
+ 人民币、工业金属\n关注点: 2026 全年收官数据＋12 月工
+ 业增加值／社零／固投／房地产，检验「全年 4.5%–5.0% 
+ 目标」达成与需求端修复；与达沃斯年会、MLK 美股休市
+ 同日，亚洲时段定价权重高。\n来源: 国家统计局《2027
+ 年国家统计局主要统计信息发布日程表》（2026/12/28 发
+ 布，国民经济运行情况 1 月 18/一 10:00）：https://www.stats.
+ gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n— 生成自「下周
+ 经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口
+ 径
 LOCATION:中国
 CATEGORIES:中国资产\,macro
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
 ACTION:DISPLAY
 DESCRIPTION:20分钟后：中国2026全年GDP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270127-a4753a6897@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270127T140000
+DTEND;TZID=Asia/Shanghai:20270127T144500
+SUMMARY:阿斯麦Q4财报
+DESCRIPTION:全称: 阿斯麦 ASML Q4 2026 财报\n重要性: ★★★
+ ★☆\n状态: 预计\n北京时间: 14:00（美东: 1/27 01:00）\n前
+ 值: Q3 2026：来源未获取，待核实\n预期: 未获取\n关联资
+ 产: 美股、费城半导体指数、AI 算力链\n关注点: 欧洲半
+ 导体设备龙头财报，订单与 2027 年 EUV/High-NA 指引对全球
+  AI 资本开支预期有风向标意义；日期尚未经公司 IR 确
+ 认，标预计。\n来源: 来源：未获取，待核实（The Right Tr
+ ader 财报日历列 2027/1/27，ASML 公司 IR 尚未确认）\n— 生
+ 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
+ tiv/FactSet 口径
+LOCATION:美股
+CATEGORIES:财报
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：阿斯麦Q4财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-829fb744af@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T030000
+DTEND;TZID=Asia/Shanghai:20270128T033000
+SUMMARY:美联储1月FOMC决议
+DESCRIPTION:全称: 美联储 FOMC 1月26–27日会议利率决议（含
+ 主席记者会 03:30）\n重要性: ★★★★★\n状态: 已确认
+ （美联储官方 2027 会议日历：1/26–27 会议、1/27 14:00 ET 
+ 公布）\n北京时间: 03:00（美东: 1/27 14:00）\n前值: 12/9 会
+ 议加息 25bp 至 4.00%–4.25%（12–0），点阵图 2027 年底中
+ 值 4.6%\n预期: 未获取\n关联资产: 美股、美债、美元、黄
+ 金\n关注点: 2027 年首次 FOMC 决议（无点阵图／SEP），紧
+ 接 12 月 PCE 核心 +3.4% 与 Q4 GDP 初值，是验证「更高更久
+ 」与 1 月再加息定价的核心节点；记者会 14:30 ET＝北京 
+ 03:30。\n来源: Federal Reserve《2027 FOMC Meetings》（January 26–
+ 27，政策声明 14:00 ET、记者会 14:30 ET）：https://www.federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm ；新闻稿：https://www.fe
+ deralreserve.gov/newsevents/pressreleases/monetary20261112a.htm\n— 生
+ 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
+ tiv/FactSet 口径
+LOCATION:政策/央行
+CATEGORIES:美国\,央行/政策
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美联储1月FOMC决议
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-5fe3bdd4e8@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T050000
+DTEND;TZID=Asia/Shanghai:20270128T054500
+SUMMARY:微软FY27Q2财报
+DESCRIPTION:全称: 微软 MSFT FY2027 Q2 财报\n重要性: ★★★★
+ ★\n状态: 预计（第三方日历列 1/27 盘后，公司 IR 尚未
+ 确认）\n北京时间: 05:00（美东: 1/27 16:00）\n前值: FY27Q1（
+ 2026/10/28）：营收 $922.8 亿 +18.8%、非 GAAP EPS $4.89、Azure 固
+ 定汇率 +48%\n预期: 未获取\n关联资产: 美股、纳指、AI 算
+ 力链、云计算\n关注点: 与 FOMC 决议同夜落地，Azure 增速
+ 、资本开支与商业积压订单是 AI 投资回报叙事的核心验
+ 证；日期未经公司 IR 确认，标预计。\n来源: 来源：未
+ 获取，待核实（Wall Street Horizon／Synoptic 列 2027/1/27 盘后
+ 预估；微软投资者关系页尚未公布日期）\n— 生成自「
+ 下周经济大事日历」，一致预期仅采用彭博/Refinitiv/FactS
+ et 口径
+LOCATION:美股
+CATEGORIES:财报
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：微软FY27Q2财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-c93c41c503@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T050100
+DTEND;TZID=Asia/Shanghai:20270128T054600
+SUMMARY:MetaQ4财报
+DESCRIPTION:全称: Meta Platforms（META）Q4 2026 财报\n重要性: 
+ ★★★★☆\n状态: 预计（第三方日历列 1/27 盘后，公司
+  IR 尚未确认）\n北京时间: 05:01（美东: 1/27 16:01）\n前值:
+  Q3 2026：来源未获取，待核实\n预期: 未获取\n关联资产: 
+ 美股、纳指、AI 算力链、广告\n关注点: 广告收入与 AI 
+ 基础设施资本开支指引牵动算力链估值；日期与公司披
+ 露时段均待 IR 确认。\n来源: 来源：未获取，待核实（Th
+ e Right Trader／Wall Street Horizon 列 2027/1/27 盘后预估）\n— 
+ 生成自「下周经济大事日历」，一致预期仅采用彭博/Ref
+ initiv/FactSet 口径
+LOCATION:美股
+CATEGORIES:财报
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：MetaQ4财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-6e007d2d63@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T050200
+DTEND;TZID=Asia/Shanghai:20270128T054700
+SUMMARY:特斯拉Q4财报
+DESCRIPTION:全称: 特斯拉 Tesla（TSLA）Q4 2026 财报\n重要性: 
+ ★★★★☆\n状态: 预计（第三方日历列 1/27 盘后，公司
+  IR 尚未确认）\n北京时间: 05:02（美东: 1/27 16:02）\n前值:
+  Q3 2026：EPS $0.48（来源：NextEarningsDate 历史口径，非彭博
+ /Refinitiv）\n预期: 未获取\n关联资产: 美股、纳指、新能
+ 源车、储能\n关注点: 全年交付、汽车毛利率与能源／机
+ 器人业务进展；与微软／Meta 同夜构成「超级财报夜」
+ ，日期待 IR 确认。\n来源: 来源：未获取，待核实（Wall 
+ Street Horizon／NextEarningsDate／Synoptic 列 2027/1/27 盘后预估
+ ，三方口径不一，TipRanks 另列 2/3）\n— 生成自「下周经
+ 济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美股
+CATEGORIES:财报
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：特斯拉Q4财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-4343d78cbd@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T213000
+DTEND;TZID=Asia/Shanghai:20270128T220000
+SUMMARY:美国Q4GDP初值
+DESCRIPTION:全称: 美国 Q4 2026 GDP 初值（Advance Estimate）＋ 20
+ 26 全年 GDP\n重要性: ★★★★★\n状态: 已确认（BEA 官方
+  2027 日程：1/28 08:30 ET）\n北京时间: 21:30（美东: 1/28 08:30
+ ）\n前值: Q3 2026 终值 +4.3%（二次估算持平；个人消费 +3.
+ 9%、非住宅固投 +15.4%、净出口拖累 3.14pp）\n预期: 未获
+ 取\n关联资产: 美股、美债、美元、黄金\n关注点: ⚠️ B
+ EA 官方日历确认 Q4 GDP 初值为 1/28（非部分第三方日历所
+ 列 1/26），且与 12 月 PCE 同日发布——FOMC 决议后 18 小
+ 时即迎增长与通胀双验证，是 1 月末资产定价的核心。\
+ n来源: U.S. BEA《Release Schedule 2027》（January 28 08:30 AM News: 
+ GDP Advance Estimate\, 4th Quarter and Year 2026）：https://www.bea.gov
+ /news/schedule/next-year\n— 生成自「下周经济大事日历」，
+ 一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国Q4GDP初值
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270128-d9a5573230@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270128T213100
+DTEND;TZID=Asia/Shanghai:20270128T220100
+SUMMARY:美国12月PCE
+DESCRIPTION:全称: 美国 12月 PCE 物价指数（含核心 PCE）＋ 
+ 个人收入与支出\n重要性: ★★★★☆\n状态: 已确认（BE
+ A 官方 2027 日程：1/28 08:30 ET）\n北京时间: 21:31（美东: 1/
+ 28 08:31）\n前值: 11月：整体同比 +3.8%／环比 +0.1%、核心
+ 同比 +3.4%（2023/11 来最高）／环比 +0.2%\n预期: 未获取\n
+ 关联资产: 美债、美元、美股、黄金\n关注点: FOMC 最偏
+ 好的通胀口径，与 Q4 GDP 初值同分钟落地；核心 PCE 若继
+ 续黏在 3.4% 附近，将强化「更高更久」与 1 月加息定价
+ 。\n来源: U.S. BEA《Release Schedule 2027》（January 28 08:30 AM Ne
+ ws: Personal Income and Outlays\, December 2026）：https://www.bea.gov/
+ news/schedule/next-year\n— 生成自「下周经济大事日历」，
+ 一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国\,inflation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国12月PCE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270129-bc0cafe20b@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270129T053000
+DTEND;TZID=Asia/Shanghai:20270129T061500
+SUMMARY:苹果FY27Q1财报
+DESCRIPTION:全称: 苹果 Apple（AAPL）FY2027 Q1 财报\n重要性: 
+ ★★★★★\n状态: 预计（第三方日历列 1/28 盘后，公司
+  IR 尚未确认）\n北京时间: 05:30（美东: 1/28 16:30）\n前值:
+  FY26Q4（2026/11/2）：营收 $1\,144.77 亿 +11.7%、EPS $2.10、毛
+ 利率 47.9%、大中华区 +21%\n预期: 未获取\n关联资产: 美股
+ 、纳指、消费电子、苹果链\n关注点: 假日季 iPhone／服
+ 务业务与大中华区表现，是「超级财报夜」后的收官验
+ 证；多个第三方日历存在差异（1/28 与 2/4），未经公司 
+ IR 确认，标预计。\n来源: 来源：未获取，待核实（Benzin
+ ga／Theta／Wall Street Horizon 列 2027/1/28 盘后预估；TipRanks 
+ 另列 2/4；Apple IR 未公告）\n— 生成自「下周经济大事日
+ 历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美股
+CATEGORIES:财报
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：苹果FY27Q1财报
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270129-a798d27176@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270129T213000
+DTEND;TZID=Asia/Shanghai:20270129T220000
+SUMMARY:美国Q4就业成本指数
+DESCRIPTION:全称: 美国 Q4 2026 就业成本指数（ECI）\n重要性
+ : ★★★★☆\n状态: 已确认（BLS 官方日程：2027/1/29 08:30
+  ET）\n北京时间: 21:30（美东: 1/29 08:30）\n前值: Q3 2026 ECI
+ ：未获取，待核实\n预期: 未获取\n关联资产: 美债、美
+ 元、美股、黄金\n关注点: 2027 年首份劳动成本读数，与 
+ Q4 GDP／12 月 PCE 共同刻画「工资—通胀」循环，是 FOMC 
+ 后政策路径的关键补充。\n来源: 美国劳工统计局（BLS）
+ 《Schedule of Selected Releases for January 2027》（Friday\, January 2
+ 9\, 08:30 AM: Employment Cost Index\, Q4 2026）：https://www.bls.gov/sc
+ hedule/2027/01_sched_list.htm\n— 生成自「下周经济大事日历
+ 」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美国
+CATEGORIES:美国
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：美国Q4就业成本指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econ-20270131-c9b2d95e7e@weekly-econ-calendar
+DTSTAMP:20261228T121107Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270131T093000
+DTEND;TZID=Asia/Shanghai:20270131T100000
+SUMMARY:中国1月官方PMI
+DESCRIPTION:全称: 中国 1月 官方 PMI（制造业／非制造业／
+ 综合）\n重要性: ★★★★☆\n状态: 已确认（国家统计
+ 局《2027年主要统计信息发布日程表》：1/31 09:30）\n北京
+ 时间: 09:30（美东: —）\n前值: 12月：制造业／非制造业
+ ／综合 未获取，待核实\n预期: 未获取\n关联资产: A股、
+ 港股、人民币、工业金属\n关注点: 2027 年首份官方景气
+ 读数，与 1/18 全年 GDP、1/20 LPR 连读，检验年初政策与需
+ 求修复斜率；虽为周日发布，A 股下一个交易日即反映
+ 。\n来源: 国家统计局《2027年国家统计局主要统计信息
+ 发布日程表》（2026/12/28 发布，采购经理指数月度报告 1
+  月 31/日 09:30）：https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t2026
+ 1227_1966161.html\n— 生成自「下周经济大事日历」，一致
+ 预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:中国
+CATEGORIES:中国资产
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：中国1月官方PMI
 END:VALARM
 END:VEVENT
 END:VCALENDAR
