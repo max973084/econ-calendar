@@ -19,80 +19,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:econ-20261231-9c94391258@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261231T030000
-DTEND;TZID=Asia/Shanghai:20261231T033000
-SUMMARY:美联储12月FOMC纪要
-DESCRIPTION:全称: 美联储 FOMC 12月8–9日会议纪要\n重要性: 
- ★★★★☆\n状态: 已确认（美联储官方：12/30 14:00 ET＝
- 北京 12/31 03:00；已公布）\n北京时间: 03:00（美东: 12/30 14
- :00）\n前值: 12/8–9 会议已加息 25bp 至 4.00%–4.25%（12–0
- ），点阵图 2027 年底中值 4.6%；决议、点阵图与 SEP 已于
-  12/10 03:00（北京）公布并移出本窗口\n预期: —\n公布值:
-  与会者一致支持 12/9 加息 25bp 至 4.00%–4.25%（12–0）；
- 几乎所有与会者认为在其基准经济情景下进一步加息可
- 能是适宜的；多数认为通胀向 2% 目标回落的进程已陷入
- 停滞、物价上涨压力持续，几乎所有官员认为通胀风险
- 仍偏上行；个别／几位与会者指出，若通胀未能令人信
- 服地向 2% 靠近，未来单次加息超过 25bp 可能有必要——
- 其中几位认为 12 月加息 50bp「会有好处」，但最终认为
- 加息 25bp「更为合适」\n关联资产: 美股、美债、美元、
- 黄金\n关注点: 结果：基调略偏鹰——几乎全体与会者认
- 为进一步加息可能是适宜的、多数认为反通胀已陷入停
- 滞、通胀风险偏上行，个别官员不排除单次加息超过 25b
- p；但互换市场纪要前已定价 1 月加息 25bp 近 90%，纪要
- 落地后短端收益率反而小幅回落（2Y -2.08bp 至 4.8412%、10Y
-  -0.81bp 至 5.0561%），呈「卖预期、买事实」。\n来源: Fede
- ral Reserve 官方 2026 年 12 月日历（FOMC Minutes\, Meeting of Dece
- mber 8-9，12/30 14:00 ET）：https://www.federalreserve.gov/newsevents/
- 2026-december.htm ；纪要内容据央视新闻／中国新闻网／新
- 华财经 12/31 报道\n— 生成自「下周经济大事日历」，一
- 致预期仅采用彭博/Refinitiv/FactSet 口径
-LOCATION:政策/央行
-CATEGORIES:美国\,央行/政策
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：美联储12月FOMC纪要
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:econ-20261231-bcc98b9f50@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Shanghai:20261231T093000
-DTEND;TZID=Asia/Shanghai:20261231T100000
-SUMMARY:中国12月官方PMI
-DESCRIPTION:全称: 中国 12月 官方 PMI（制造业／非制造业／
- 综合）\n重要性: ★★★★☆\n状态: 已确认（国家统计
- 局 2026 年发布日程表：12/31 09:30）\n北京时间: 09:30（美
- 东: —）\n前值: 11月：制造业 49.4、非制造业 49.7、综合 
- 50.0（11/30 公布；制造业连续第二个月低于 50）\n预期: 
- 未获取\n关联资产: A股、人民币、商品货币\n关注点: 2026
-  年最后一个官方景气读数；制造业若连续两月低于 50，
- 将强化中央经济工作会议后政策加码预期，与 11 月经济
- 数据（12/15）共同定调年初增长斜率。\n来源: 国家统计
- 局《2026年主要统计信息发布日程表》（stats.gov.cn：采购
- 经理指数月度报告 12 月 31/四 09:30）\n— 生成自「下周
- 经济大事日历」，一致预期仅采用彭博/Refinitiv/FactSet 口
- 径
-LOCATION:中国
-CATEGORIES:中国资产
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT20M
-ACTION:DISPLAY
-DESCRIPTION:20分钟后：中国12月官方PMI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:econ-20270105-734e21c5d9@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
@@ -119,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270105-c53d913e02@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270105T230100
 DTEND;TZID=Asia/Shanghai:20270105T233100
@@ -149,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270107-bd67dcd883@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270107T230000
 DTEND;TZID=Asia/Shanghai:20270107T233000
@@ -177,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270108-30174f9992@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
@@ -204,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-932d16f0fb@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093000
 DTEND;TZID=Asia/Shanghai:20270109T100000
@@ -233,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270109-e9e498db25@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270109T093100
 DTEND;TZID=Asia/Shanghai:20270109T100100
@@ -261,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270113-8a6d298f85@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270113T213000
 DTEND;TZID=Asia/Shanghai:20270113T220000
@@ -288,8 +216,41 @@ DESCRIPTION:20分钟后：美国12月CPI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:econ-20270114-e7610a7add@weekly-econ-calendar
+DTSTAMP:20270101T005534Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Shanghai:20270114T140000
+DTEND;TZID=Asia/Shanghai:20270114T144500
+SUMMARY:台积电Q4法说会
+DESCRIPTION:全称: 台积电 TSMC Q4 2026 法说会（含 2027 指引）
+ \n重要性: ★★★★☆\n状态: 已确认（TSMC 投资者关系官
+ 方：2027/1/14 14:00 台北时间／01:00 ET，法人说明会＋电话
+ 会）\n北京时间: 14:00（美东: 1/14 01:00）\n前值: Q3 2026 实
+ 际营收 467.2 亿美元（指引 446–458 亿）、毛利率 66.4%、
+ 营业利润率 58.7%；Q4 指引营收 523–543 亿美元、毛利率 6
+ 5.0%–67.0%、营业利润率 56.5%–58.5%\n预期: 未获取\n关联
+ 资产: TSMC、费城半导体指数、英伟达／AMD、AI 资本开支
+ 链\n关注点: 【半导体产业链风向标】市场关注 2027 年营
+ 收与毛利率指引、先进制程与 CoWoS 产能、AI 加速卡与 HP
+ C 需求、资本开支及地缘风险下的海外扩产节奏；全窗
+ 口首份重量级科技硬件法说会（台北时间＝北京时间）
+ 。\n来源: TSMC 投资者关系《2026 Q4 营运报告》（2027/1/14 1
+ 4:00 台北时间／01:00 ET；缄默期 1/4–1/13）：https://investor
+ .tsmc.com/chinese/quarterly-results/\n— 生成自「下周经济大事
+ 日历」，一致预期仅采用彭博/Refinitiv/FactSet 口径
+LOCATION:美股
+CATEGORIES:财报\,tech
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT20M
+ACTION:DISPLAY
+DESCRIPTION:20分钟后：台积电Q4法说会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:econ-20270114-1e9ed29214@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T200000
 DTEND;TZID=Asia/Shanghai:20270114T204500
@@ -320,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270114-690706b96f@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270114T213000
 DTEND;TZID=Asia/Shanghai:20270114T220000
@@ -348,7 +309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270115-2bed224090@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270115T213000
 DTEND;TZID=Asia/Shanghai:20270115T220000
@@ -375,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270118-454e559895@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270118T100000
 DTEND;TZID=Asia/Shanghai:20270118T103000
@@ -406,24 +367,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270127-a4753a6897@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270127T140000
 DTEND;TZID=Asia/Shanghai:20270127T144500
 SUMMARY:阿斯麦Q4财报
 DESCRIPTION:全称: 阿斯麦 ASML Q4 2026 财报\n重要性: ★★★
- ★☆\n状态: 预计\n北京时间: 14:00（美东: 1/27 01:00）\n前
- 值: Q3 2026：来源未获取，待核实\n预期: 未获取\n关联资
- 产: 美股、费城半导体指数、AI 算力链\n关注点: 欧洲半
- 导体设备龙头财报，订单与 2027 年 EUV/High-NA 指引对全球
-  AI 资本开支预期有风向标意义；日期尚未经公司 IR 确
- 认，标预计。\n来源: 来源：未获取，待核实（The Right Tr
- ader 财报日历列 2027/1/27，ASML 公司 IR 尚未确认）\n— 生
- 成自「下周经济大事日历」，一致预期仅采用彭博/Refini
- tiv/FactSet 口径
+ ★☆\n状态: 已确认（ASML 投资者关系官方财务日历：2027
+ /1/27 Q4 2026 全年业绩，01:00 ET＝北京 14:00）\n北京时间: 14
+ :00（美东: 1/27 01:00）\n前值: Q3 2026：来源未获取，待核
+ 实\n预期: 未获取\n关联资产: 美股、费城半导体指数、AI
+  算力链\n关注点: 欧洲半导体设备龙头财报，订单与 2027
+  年 EUV/High-NA 指引对全球 AI 资本开支预期有风向标意义
+ ；日期尚未经公司 IR 确认，标预计。\n来源: ASML Investor 
+ Relations 官方财务日历（Upcoming events: Jan 27\, 2027 Q4 2026 Qua
+ rterly and full-year results）：https://investor.asml.com/\n— 生成
+ 自「下周经济大事日历」，一致预期仅采用彭博/Refinitiv
+ /FactSet 口径
 LOCATION:美股
 CATEGORIES:财报
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT20M
@@ -433,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-829fb744af@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T030000
 DTEND;TZID=Asia/Shanghai:20270128T033000
@@ -465,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-5fe3bdd4e8@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T050000
 DTEND;TZID=Asia/Shanghai:20270128T054500
@@ -494,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-c93c41c503@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T050100
 DTEND;TZID=Asia/Shanghai:20270128T054600
@@ -521,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-6e007d2d63@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T050200
 DTEND;TZID=Asia/Shanghai:20270128T054700
@@ -549,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-4343d78cbd@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T213000
 DTEND;TZID=Asia/Shanghai:20270128T220000
@@ -579,7 +542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270128-d9a5573230@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270128T213100
 DTEND;TZID=Asia/Shanghai:20270128T220100
@@ -608,7 +571,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270129-bc0cafe20b@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270129T053000
 DTEND;TZID=Asia/Shanghai:20270129T061500
@@ -637,7 +600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270129-a798d27176@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270129T213000
 DTEND;TZID=Asia/Shanghai:20270129T220000
@@ -665,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:econ-20270131-c9b2d95e7e@weekly-econ-calendar
-DTSTAMP:20261231T011422Z
+DTSTAMP:20270101T005534Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20270131T093000
 DTEND;TZID=Asia/Shanghai:20270131T100000
@@ -673,16 +636,17 @@ SUMMARY:中国1月官方PMI
 DESCRIPTION:全称: 中国 1月 官方 PMI（制造业／非制造业／
  综合）\n重要性: ★★★★☆\n状态: 已确认（国家统计
  局《2027年主要统计信息发布日程表》：1/31 09:30）\n北京
- 时间: 09:30（美东: —）\n前值: 12月：制造业／非制造业
- ／综合 未获取，待核实\n预期: 未获取\n关联资产: A股、
- 港股、人民币、工业金属\n关注点: 2027 年首份官方景气
- 读数，与 1/18 全年 GDP、1/20 LPR 连读，检验年初政策与需
- 求修复斜率；虽为周日发布，A 股下一个交易日即反映
- 。\n来源: 国家统计局《2027年国家统计局主要统计信息
- 发布日程表》（2026/12/28 发布，采购经理指数月度报告 1
-  月 31/日 09:30）：https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t2026
- 1227_1966161.html\n— 生成自「下周经济大事日历」，一致
- 预期仅采用彭博/Refinitiv/FactSet 口径
+ 时间: 09:30（美东: —）\n前值: 12月：制造业 49.5、非制
+ 造业 50.0、综合 50.4（12/31 公布；制造业连续第三个月低
+ 于 50，大型企业 50.8 重回扩张）\n预期: 未获取\n关联资
+ 产: A股、港股、人民币、工业金属\n关注点: 2027 年首份
+ 官方景气读数，与 1/18 全年 GDP、1/20 LPR 连读，检验年初
+ 政策与需求修复斜率；虽为周日发布，A 股下一个交易
+ 日即反映。\n来源: 国家统计局《2027年国家统计局主要
+ 统计信息发布日程表》（2026/12/28 发布，采购经理指数
+ 月度报告 1 月 31/日 09:30）：https://www.stats.gov.cn/xw/tjxw/tzg
+ g/202612/t20261227_1966161.html\n— 生成自「下周经济大事日历
+ 」，一致预期仅采用彭博/Refinitiv/FactSet 口径
 LOCATION:中国
 CATEGORIES:中国资产
 STATUS:CONFIRMED
